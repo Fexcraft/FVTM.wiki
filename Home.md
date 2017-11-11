@@ -8,3 +8,4 @@ This wiki is intended as a guide to create content (`addons`) for FVTM, thus it 
 
 ## Index
 - [Preparing workspace.](https://github.com/Fexcraft/FVTM/wiki/Starting-out.)
+- [Addon](https://github.com/Fexcraft/FVTM/wiki/Addon)
