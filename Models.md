@@ -66,6 +66,8 @@ public void render(VehicleData data, String usedAS, Entity entity){
     //This method is mainly called from the Entity rendered directly.
 }
 ```
+## JTMT
+When a SMP-TMT into JTMT converter will be available, info about it will be wrote down here. I guess.
 
 ## Other useful things.
 You can hold for example all 4 wheels of a vehicle inside one model, and still make any of them installable separately, configure them same as for example `T1` or `OT1` wheels (in the FVP Addon). Best example are the `default C7` wheels though (also in the FVP Addon).<br>
