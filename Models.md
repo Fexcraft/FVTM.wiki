@@ -42,7 +42,7 @@ import net.fexcraft.mod.lib.tmt.Shape2D;//if using Shapes (not Shapeboxes!)
 Also replace the extending class from `ModelVehicle` to either `VehicleModel` or `PartModel`, depending on which you are gonna use.
 - Now replace some array/variable names into those used in FVTM,
 e.g. `bodyModel` into `body`, available names you can find at [VehicleModel](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/fvtm/model/vehicle/VehicleModel.java) or [PartModel](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/fvtm/model/part/PartModel.java) respectively. You can of course create your own arrays, but beware that they aren't rendered by default, so you need to modify (override) the render methods, which are in the next points.
-- Usually you should also either comment out or remove the `flipAll();` line.
+- ~~Usually you should also either comment out or remove the `flipAll();` line.~~ <- actually, it works again as legacy method.
 - If you want to add custom animations or similar (if you know what you are doing) you can add (override) those methods:
 ```java
 //FOR VEHICLES
