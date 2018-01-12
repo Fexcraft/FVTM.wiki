@@ -55,4 +55,4 @@ GLUE (this one is not from GEP)
 - - -
 # Other useful info:
 - Vehicles can have preferred Key, that means, as long as such a Material (which is also marked as Key) exists, you will get it when spawning in Vehicle Keys, instead of the Default Key.
-- a config file for a Material should end with `.material`, else the Mod will skip the file when scanning the Addon.
+- A config file for a Material should end with `.material`, else the Mod will skip the file when scanning the Addon.
