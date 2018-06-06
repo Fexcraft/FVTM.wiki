@@ -15,7 +15,7 @@ This wiki is intended as a guide to create content (`addons`) for FVTM, thus it 
 - [Vehicle](https://github.com/Fexcraft/FVTM/wiki/Vehicle)
 - [Container](https://github.com/Fexcraft/FVTM/wiki/Container)
 ## Advanced Index
-- [Part Attributes](https://github.com/Fexcraft/FVTM/wiki/Material)
+- [Part Attributes](https://github.com/Fexcraft/FVTM/wiki/Part-Attributes)
 - - Seat Attribute
 - - Inventory Attribute
 - - Engine Attribute
