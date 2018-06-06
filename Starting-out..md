@@ -16,3 +16,4 @@
 - ... that's it.
 
 You may need to configure your IDE to add **`FCL`** into the build path, if it doesn't detect the gradle settings.
+For Eclipse I'd suggest getting the "Gradle Plugin", and import the projects as Gradle Projects.
