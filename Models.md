@@ -47,8 +47,9 @@ e.g. `bodyModel` into `body`, available names you can find at [VehicleModel](htt
 ```java
 //FOR VEHICLES
 @Override
-public void render(VehicleData data, Entity entity, int meta){
+public void render(VehicleData data, Object obj, Entity entity, int meta){
     //data = the VehicleData instance this vehicle is holding
+    //obj = unused parameter
     //entity = the entity holding this vehicledata, IS NULL if the render call comes from a block
     //meta = metadata of the block the render call comes from, if it's rendered from a block.
 }
@@ -61,7 +62,7 @@ public void render(VehicleData data, String usedAS){
 }
 
 @Override
-public void render(VehicleData data, String usedAS, Entity entity){
+public void render(VehicleData data, String usedAS, Entity entity, int meta){
     //entity = The entity being rendered
     //This method is mainly called from the Entity rendered directly.
 }
