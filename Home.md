@@ -1,10 +1,11 @@
 ### Welcome to the FVTM wiki!
-
-^ Github pretty much already wrote all important things into once sentence.
-
-
-## Information
+#### Information
 This wiki is intended as a guide to create content (`addons`) for FVTM, thus it may not contain guides for normal usage of the Mod.
+#### Basics
+Before you start, you should check out how the "system", occasionally called "API" of FVTM works!
+> [Basic Explanation](https://github.com/Fexcraft/FVTM/wiki/Basics) <<
+#### Additional Info
+A lot of things which aren't documented yet, are best found out by checking how other Addons (especially official ones) have it made.
 
 ## General Index
 - [Preparing workspace.](https://github.com/Fexcraft/FVTM/wiki/Starting-out.)
