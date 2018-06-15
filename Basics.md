@@ -37,6 +37,7 @@ A **Material** is usually a generic Item, which can be created via a simple tiny
 - ... quite much that's it.
 - _Can be used as "Vehicle Keys"_
 - _Can be used as "Fuel Containers/Canisters"_
+
 Materials behave mostly like normal items, in addition to that you can configure them to work as "Vehicle Key", and you can configure a Vehicle/Car to use that "Material" as default Key Type.
 - - - -
 A **Consumable** is also another type of generic Items, this ones are specifically for "consumption", meaning, these items you can eat or drink, they hold data like for example:
