@@ -13,3 +13,6 @@ Among other you can create with FVTM packs:
 
 The wiki is still work in progress!
 Help is appreciated!
+
+# Want to create Content?
+Start here! [[Setting Up]]
