@@ -1,0 +1,15 @@
+# Welcome to the FVTM Wiki!
+
+FVTM is a mod featuring and allowing you to create many things - relatively simple up to advanced.
+Among other you can create with FVTM packs:
+- vehicles
+- parts for vehicles
+- materials / generic items
+- - vehicle keys
+- - fuel containers
+- food & beverages
+- containers
+- roadsigns
+
+The wiki is still work in progress!
+Help is appreciated!
