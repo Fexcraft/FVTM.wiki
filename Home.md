@@ -16,3 +16,6 @@ Help is appreciated!
 
 # Want to create Content?
 Start here! [[Setting Up]]
+
+# Need info on other things?
+_Well, not written yet._
