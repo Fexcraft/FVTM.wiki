@@ -17,7 +17,7 @@ The wiki is still work in progress!
 Help is appreciated!
 
 # Do I need to know java?
-Depending on what you want to do - **no**.    
+### Depending on what you want to do - ``no``.    
 A lot is pre-configured, a lot you can do via the config files.    
 GUIs, Inventories, Fluids, Capabilities, all is there, you just give the mod your assets (textures/models)    
 and a configuration file for each of the DataTypes (Vehicle, Part, Material, etc.) - that's it.   
