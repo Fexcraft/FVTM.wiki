@@ -2,7 +2,7 @@
 
 # Welcome to the FVTM Wiki!
 
-FVTM is a mod featuring and allowing you to create many things - relatively simple up to advanced.
+FVTM is a mod featuring and allowing you to create many things - relatively simple up to advanced.    
 Among other you can create with FVTM packs:
 - vehicles
 - parts for vehicles
@@ -16,8 +16,17 @@ Among other you can create with FVTM packs:
 The wiki is still work in progress!
 Help is appreciated!
 
+# Do I need to know java?
+Depending on what you want to do - **no**.    
+A lot is pre-configured, a lot you can do via the config files.    
+GUIs, Inventories, Fluids, Capabilities, all is there, you just give the mod your assets (textures/models)    
+and a configuration file for each of the DataTypes (Vehicle, Part, Material, etc.) - that's it.   
+
+You need to know java if you want to do more advanced things - like Vehicle Scripts.    
+You have to know what you're doing then, but if you do, it's not all too hard either.
+
 # Want to create Content?
-Start here! [[Setting Up]]
+You can start over there: [[Setting Up]]
 
 # Need info on other things?
 _Well, not written yet._
