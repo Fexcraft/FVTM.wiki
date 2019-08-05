@@ -43,8 +43,13 @@ Afterwards:
 - [[Consumable]] (Food, Beverages)
 - [[Fuel]]
 - [[RoadSign]]
-- (shipping) [[Container]]
+- [[Container]] (shipping)
+
+Things requiring code or compiling:
 - [[Models]]
+- [[Vehicle Scripts]]
+- [[Installation Handler]] (custom)
+- [[Part Function]] (custom)
 
 
 # Need info on other things?
