@@ -21,3 +21,4 @@ Once you downloaded the PDK, do like you would with an [Forge MDK](https://mcfor
   - when using Eclipse - import it as GRADLE project!
 
 ### Now you can check out the other Guides!
+### But first make sure to fill out the fields... [[Setting Up - Step 2]]
