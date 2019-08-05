@@ -1,3 +1,5 @@
+## Note: the wiki will be only updated with info for FVTM 3 and up.
+
 # Welcome to the FVTM Wiki!
 
 FVTM is a mod featuring and allowing you to create many things - relatively simple up to advanced.
