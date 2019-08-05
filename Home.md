@@ -36,7 +36,7 @@ Afterwards:
   - [[Part - Inventory Function]]
   - [[Part - Wheel Positions Function]]
   - [[Part - (shipping) Container Function]]
-- [[Material_]]
+- [[Material]]
 - [[Consumable]] (Food, Beverages)
 - [[Fuel]]
 - [[RoadSign]]
