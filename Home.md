@@ -30,6 +30,9 @@ You can start over there: [[Setting Up]]
 Afterwards:
 - [[Vehicle]]
 - [[Part]]
+  - [[Part - Default Installation Handler]]
+  - [[Part - Wheel Installation Handler]]
+  - <-->
   - [[Part - Seats Function]]
   - [[Part - Wheel Function]]
   - [[Part - Engine Function]]
