@@ -46,8 +46,8 @@ Afterwards:
 - [[Container]] (shipping)
 
 Things requiring code or compiling:
-- [[Models]]
-- [[Vehicle Scripts]]
+- [[Model]]s
+- [[Vehicle Script]]s
 - [[Installation Handler]] (custom)
 - [[Part Function]] (custom)
 
