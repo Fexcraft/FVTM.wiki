@@ -1,7 +1,7 @@
 ```yml
 # Function Overview
 Name: Engine Function
-Function: marks the part as _Engine_ and stores engine related values
+Function: marks the part as Engine and stores engine related values
 From FVTM: yes
 ```
 
