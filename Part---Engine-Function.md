@@ -5,7 +5,7 @@ Function: marks the part as Engine and stores engine related values
 From FVTM: yes
 ```
 
-The Engine Function allows you to a part as Vehicle _Engine_.
+The Engine Function allows you to set a part as Vehicle _Engine_.
 
 Example config (taken from [GEP](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/resources/assets/gep/config/parts/DieselEngine.part)):
 ```json
