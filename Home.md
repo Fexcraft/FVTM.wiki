@@ -7,8 +7,8 @@ Among other you can create with FVTM packs:
 - vehicles
 - parts for vehicles
 - materials / generic items
-- - vehicle keys
-- - fuel containers
+  - vehicle keys
+  - fuel containers
 - food & beverages
 - fully functional (shipping) containers
 - roadsigns
