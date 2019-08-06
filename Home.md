@@ -48,7 +48,7 @@ Afterwards:
 Things requiring code or compiling:
 - [[Model]]s
 - [[Vehicle Script]]s
-- [[Installation Handler]] (custom)
+- [[Part Installation Handler]] (custom)
 - [[Part Function]] (custom)
 
 
