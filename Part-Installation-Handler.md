@@ -15,7 +15,7 @@ Especially if someone then selected a category for another vehicle kind...
 
 Well! That's fixed with _**`Installation Handlers!`**_    
 If you select the "default" one, you get all features as before    
-(that is, configure compatible vehicles for the part, or incompatible).
+(that is, configure compatible vehicles for the part, or incompatible).    
 But also you can select specialized Installation handlers for your Part    
 like the [[Part - Wheel Installation Handler]], it will show you only relevant    
 categories into which you can install the wheel, no more, no less.
