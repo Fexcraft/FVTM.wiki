@@ -37,8 +37,8 @@ Here the overview of the Fields in a part json config file:
 - `Addon` - the addon the part is in, e.g. `fvtm:gep`
 - `Name` - optional name field
 - `Description` - can be either a `string` (supports line breaks `\n`) or `string array`
-- `Texture` - optional, one [[NamedResourceLocation]] - the container's texture
-- `Textures` - optional array of [[NamedResourceLocation]]s - the container's textures
+- `Texture` - optional, one [[NamedResourceLocation]] - the parts's texture
+- `Textures` - optional array of [[NamedResourceLocation]]s - the part's textures
 - `Attributes` - optional, see [[Attribute]]
 - `Modifiers` - optional, see [[Modifier]]
 - `Function` - optional, defines one function
