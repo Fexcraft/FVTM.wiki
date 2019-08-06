@@ -5,8 +5,8 @@ File Ending: .part
 Has Own Item: yes
 Has TMT Model: yes/optional
 
-Config location: ./assets/<packid>/config/materials/<here>.material
-Model location: net.fexcraft.mod.addon.<packid>.models.container.<here> OR CUSTOM
+Config location: ./assets/<packid>/config/parts/<here>.part
+Model location: net.fexcraft.mod.addon.<packid>.models.part.<here> OR CUSTOM
 ```
 
 Parts are essential if you want to create vehicles in FVTM.    
@@ -51,8 +51,8 @@ set as `"null"` if the part is expected to have no model
 - - -
 This datatype creates _`an own`_ Item, as such you will need to create a ItemModel JSON and supply a texture,    
 this is a vanilla/forge process, as such customisation and other is not matter of FVTM.    
-The expected path for the model will be `/assets/<packid>/models/item/<materialid>.json`   
-The usual path for the texture is `/assets/<packid>/textures/items/<materialid>.png`   
+The expected path for the model will be `/assets/<packid>/models/item/<partid>.json`   
+The usual path for the texture is `/assets/<packid>/textures/items/<partid>.png`   
 For more info how the JSON should look, either take a look at GEP or vanilla minecraft.
 - - -
 This datatype **`OVERRIDES`** (only with WHEEL function) the default Item Rendering, as such the    
