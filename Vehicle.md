@@ -1,0 +1,59 @@
+```yml
+# Data Overview
+DataType: VEHICLE
+File Ending: .vehicle
+Has Own Item: yes
+Has TMT Model: yes
+
+Config location: ./assets/<packid>/config/vehicles/<here>.vehicle
+Model location: net.fexcraft.mod.addon.<packid>.models.vehicle.<here> OR CUSTOM
+```
+
+Vehicles are one of the core features of FVTM.    
+Back when FVTM (or it's precedessor FVM) was started, the aim was to be    
+able to create an unitary "Vehicle" data compound, which could get used    
+across various entity systems from various Mods. FVTM was not intended to    
+have own entities, but sadly things didn't work out that way.    
+The idea isn't given up on, eventually it will be possible in the future.    
+
+By creating a Vehicle in FVTM you make something which you will be able to    
+spawn ingame and drive (/swim/fly/float/drive on rails/etc) around ingame.    
+While currently there is a `LAND` and `WATER` entity system available    
+an `AIR` system is considered and a `RAIL` system under rewrite!
+
+A Vehicle can be basic - spawn it, drive around, carry cargo, or advanced.    
+While you may know already from the [[Part]] wiki page about _Functions_,    
+_Attributes_ and eventually _Modifiers_, there are also _[[Vehicle Script]]s_.    
+With them you can give actual new features to a vehicle or change/override   
+it's behaviour outside of that is available in FVTM by default.
+
+Some examples are at [FVP](https://github.com/Fexcraft/FVP/tree/master/src/main/resources/assets/fvp/config/vehicles)!
+- - -
+Here the overview of the Fields in a vehicle json config file:
+- `RegistryName` - the registryname, should be `packid:vehicle_id`
+- `Addon` - the addon the vehicle is in, e.g. `fvtm:fvp`
+- `Name` - optional name field
+- `Description` - can be either a `string` (supports line breaks `\n`) or `string array`
+- `VehicleType` - e.g. LAND, WATER, AIR, RAIL, default is LAND, see [VehicleType.class](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/fvtm/data/vehicle/VehicleType.java)
+- `Texture` - optional, one [[NamedResourceLocation]] - the vehicle's texture
+- `Textures` - optional array of [[NamedResourceLocation]]s - the vehicle's textures
+- `Primary` - optional, default primary [[RGB]] color
+- `Secondary` - optional, default secondary [[RGB]] color
+- `RequiredParts` - optional, (category) list of required parts for the vehicle to spawn
+- `Attributes` - the vehicle's default [[Attribute]]s
+- `WheelPositions` - the vehicle's default wheel positions ([[WheelSlot]]),    
+unless you **are for sure** using parts for this vehicle specifying the default positions    
+you should specify them in the vehicle's config _here_
+- `LegacyData` - [[LegacyData]] compound, required for the default entity system
+- `Trailer` - (boolean) set to `true` if this is a TRAILER
+- `Wagon` - (boolean) alternative duplicate of `Trailer`
+- `Model` - the [[Model]], check the wiki page on how to define it
+- - -
+This datatype creates _`an own`_ Item, as such you will need to create a ItemModel JSON and supply a texture,    
+this is a vanilla/forge process, as such customisation and other is not matter of FVTM.    
+The expected path for the model will be `/assets/<packid>/models/item/<vehicleid>.json`   
+The usual path for the texture is `/assets/<packid>/textures/items/<vehicleid>.png`   
+For more info how the JSON should look, either take a look at GEP or vanilla minecraft.
+- - -
+This datatype **`OVERRIDES`** (unless changed in config) the default Item Rendering, as such the    
+vanilla JSON model may not get displayed, but instead a 3D representation if this `Vehicle's` Model will be.
