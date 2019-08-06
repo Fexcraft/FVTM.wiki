@@ -5,8 +5,8 @@ Function: allows the part to store an Inventory
 From FVTM: yes
 ```
 
-The Inventory Function allows the part to hold an inventory,    
-which can store either Items or Fluids (and in the future maybe more).   
+The Inventory Function allows the part to hold an inventory which    
+can store either Items or Fluids (and in the future maybe more).   
 It will be available then in the Vehicle.
 
 Example config (taken from [FVP](https://github.com/Fexcraft/FVP/blob/master/src/main/resources/assets/fvp/config/parts/c10/C10Interior.part)):
@@ -27,7 +27,7 @@ Here an overview of the available fields:
 - `fluid` - optional, the default fluid if FLUID type (*may be defunct*)
 - `seats` - optional, either a single string or string array    
 sets from which seats the inventory can be accessed    
-(note: driver can access any none the less)
+(note: driver can access any inventory in the vehicle)
 - `whitelist` - optional _whitelist_ to allow only specific items, pattern as follows:
   - `{ "id": "minecraft:stone", "meta": 2 }`, the meta value is _optional_
 - `blacklist` - optional _blacklist_ to disallow specific items, pattern as follows:
