@@ -34,7 +34,7 @@ Some examples are at [FVP](https://github.com/Fexcraft/FVP/tree/master/src/main/
 - - -
 Here the overview of the Fields in a part json config file:
 - `RegistryName` - the registryname, should be `packid:part_id`
-- `Addon` - the addon the part is in, e.g. `fvtm:gep`
+- `Addon` - the addon the part is in, e.g. `fvtm:fvp`
 - `Name` - optional name field
 - `Description` - can be either a `string` (supports line breaks `\n`) or `string array`
 - `Texture` - optional, one [[NamedResourceLocation]] - the parts's texture
