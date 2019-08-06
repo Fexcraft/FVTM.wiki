@@ -5,8 +5,8 @@ Function: allows the part to store an Inventory
 From FVTM: yes
 ```
 
-The Engine Function allows the part to hold an inventory,    
-which can store either Items or Fluids (and in the future maybe more).
+The Inventory Function allows the part to hold an inventory,    
+which can store either Items or Fluids (and in the future maybe more).   
 It will be available then in the Vehicle.
 
 Example config (taken from [FVP](https://github.com/Fexcraft/FVP/blob/master/src/main/resources/assets/fvp/config/parts/c10/C10Interior.part)):
