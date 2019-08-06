@@ -7,7 +7,7 @@ JSON config: yes
 ```
 
 Part Installation Handlers are a new feature added in FVTM 3.    
-Before you had to setup a part's installable categories and had to choice    
+Before you had to setup a part's installable categories and had the choice    
 to set with vehicle vehicle it is compatible and with which not etc.    
 Well, that's still how it works, but for some things (e.g. wheels) defining    
 all possible installation categories could become... irrating...     
