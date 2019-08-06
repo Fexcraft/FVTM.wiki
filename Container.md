@@ -42,4 +42,4 @@ The usual path for the texture is `/assets/<packid>/textures/items/<containerid>
 For more info how the JSON should look, either take a look at GEP or vanilla minecraft.
 - - -
 This datatype **`OVERRIDES`** (unless changed in config) the default Item Rendering, as such the    
-vanilla JSON model may not get displayed, but instead a 3D representation if this `Containers` Model will be.
+vanilla JSON model may not get displayed, but instead a 3D representation if this `Container's` Model will be.
