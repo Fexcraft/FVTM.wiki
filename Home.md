@@ -61,5 +61,7 @@ Other things:
 - [[ContentFilter]]
 - [[NamedResourceLocation]]
 
-# Need info on other things?
-_Well, not written yet._
+# General Usage Guides?
+Well, not written yet, you can always join our discord for general help    
+or if you want to write a guide, ***or if you made a video or something    
+and want it linked here.***
