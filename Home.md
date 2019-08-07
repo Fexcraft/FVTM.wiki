@@ -56,8 +56,8 @@ Other things:
 - [[Attribute]]
   - [[Modifier]]
 - [[WheelSlot]]
-- [[LegacyData]]
 - [[LegacySystem]]
+  - [[LegacyData]]
 - [[ContentFilter]]
 - [[NamedResourceLocation]]
 
