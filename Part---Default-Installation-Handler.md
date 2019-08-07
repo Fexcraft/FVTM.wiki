@@ -45,17 +45,17 @@ Here an overview of the available fields:
 - `Handler` - the id of the wanted handler, it is `default`
 - `Removable` - (boolean) optional, if the part can be afterwards removed from the vehicle
 - `CustomCategory` - (boolean) optional, if the part can be installed into a player specified category
-- `Compatible` - this is an JSON array with the compatible vehicles and offsets listed (each a JSON object)
+- `Compatible` - **optional**, this is an JSON array with the compatible vehicles and offsets listed (each a JSON object)
   - e.g. `{ "vehicle": "<packid>:<vehicleid>", "x": x, "y": y, "z": z}`
     - `vehicle` - the unique id of the vehicle
     - `x` - x coordinate of the seat, may/can be `0`
     - `y` - y coordinate of the seat, may/can be `0`
     - `z` - z coordinate of the seat, may/can be `0`
-- `Incompatible` - this is an JSON array with the incompable parts per vehicle listed (each a JSON object)
+- `Incompatible` - **optional**, this is an JSON array with the incompable parts per vehicle listed (each a JSON object)
   - e.g. `{ "vehicle": "<packid>:<vehicleid>", "parts": [ "categories", "here" ] }`
     - `vehicle` - the unique id of the vehicle
     - `parts` - an string array with incompatible part categories
-- `Required` - this is an JSON array with the incompable parts per vehicle listed (each a JSON object)
+- `Required` - **optional**, this is an JSON array with the incompable parts per vehicle listed (each a JSON object)
   - e.g. `{ "vehicle": "<packid>:<vehicleid>", "parts": [ "categories", "here" ] }`
     - `vehicle` - the unique id of the vehicle
     - `parts` - an string array with required part categories
