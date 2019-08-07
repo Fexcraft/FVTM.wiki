@@ -7,7 +7,7 @@ From FVTM: yes
 
 The Wheel Function defines a Part as WHEEL, that is about all.   
 The actual size and other values of the wheel you have to setup    
-in the [[Wheel Installation Handler]]!
+in the [[Part - Wheel Installation Handler]]!
 
 Example config:
 ```json
