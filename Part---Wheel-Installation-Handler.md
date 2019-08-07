@@ -28,4 +28,5 @@ Here an overview of the available fields:
 - `Removable` - (boolean) optional, if the part can be afterwards removed from the vehicle
 - `Radius` - radius of the wheel ([circle radius](https://en.wikipedia.org/wiki/Radius)) in "pixel/texel" (16th of a block)
 - `Width` - width of the wheel
-- `Connector` - connector size, e.g. if 2, will only install on wheelslots with size 2
+- `Connector` - connector size, e.g. if 2, will only install on wheelslots with size 2    
+if leaving empty, defaults to `0` (zero)
