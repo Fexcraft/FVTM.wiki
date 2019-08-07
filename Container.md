@@ -15,7 +15,8 @@ While other mods may add "shipping containers" only those in FVTM
 available in various sizes, capable to hold wast inventories of items or fluids.    
 Perhaps in the future able to store FE, pallets and other.
 
-Containers are by default `3` blocks `HEIGH` and `3` blocks `WIDE`, the `LENGTH` differs `from 1 to 12` blocks.
+Containers are by default `3` blocks `HEIGH` and `3` blocks `WIDE`,    
+the `LENGTH` differs `from 1 to 12` blocks.
 
 Some examples are at [HCP](https://github.com/Fexcraft/FVTM/tree/1.12.2/src/main/resources/assets/hcp/config/containers)!
 - - -
