@@ -70,7 +70,7 @@ category, it will not install elsewhere
 - `seat` - optional, the seat the attribute is assigned to (ingame)
 
 ### _Modifiers_
-Attributes can have [[Modifier]]s, those are added into the vehicle via [[Parts]].
+Attributes can have [[Modifier]]s, those are added into the vehicle via [[Parts]].    
 It happens in a similar manner as adding Attributes.
 
 Modifiers allow for example to rise a specific value when a part is installed.    
