@@ -28,6 +28,18 @@ your Vehicle or Part Config file.
 too, but it is considered to be removed, so do not get used to    
 it, or convince me they are useful for parts.
 
+Example config (taken from FVP):
+```json
+{
+    "__comment": "Vehicle JSON file.",
+    "Attributes": [
+    	{ "id":"weight", "type": "float", "value": 1480 },
+    	{ "id":"constructor_length", "type": "float", "value": 3 },
+    	{ "id":"constructor_height", "type": "float", "value": -9 },
+    	{ "id":"constructor_wheel_offset", "type": "float", "value": 18 }
+    ]
+}
+```
 Here an overview of the fields:
 - `id` - the ID of the attribute
 - `type` - the value type of your attribute, available ones are:
