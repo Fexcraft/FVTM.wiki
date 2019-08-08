@@ -13,7 +13,7 @@ othergroup.addPrograms(DefaultPrograms.RGB_SECONDARY, DefaultPrograms.FRONT_LIGH
 anothergroup.addProgram("fvtm:rgb_primary");
 ```
 - - - - -
-Here a list with their function & eventual usuge:
+Here a list with their function & eventual usage:
 - `RGB_PRIMARY` - paints the group into the vehicle/container's primary colour
 - `RGB_SECONDARY` - paints the group into the vehicle/container's secondary colour
 - `ALWAYS_GLOW` - will give a constant "glow" effect to the group
