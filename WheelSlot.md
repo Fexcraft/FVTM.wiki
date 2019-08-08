@@ -15,11 +15,13 @@ a new height/rotation point for the vehicle.
 **`NOTE:`** If you want to use a vehicle in the [[LegacySystem]]    
 make sure to either define all default 4 slots in the vehicle config    
 or be sure that the vehicle has parts which supply all 4 via the    
-[[Part - Wheel Positions Function]].
+[[Part - Wheel Positions Function]]. The 4 slot ids for land/water vehicles are:    
+`"left_back_wheel", "right_back_wheel", "right_front_wheel", "left_front_wheel"`
 
-It it planned that in the future a more dynamic system will make    
-use of _all_ wheel slots in a vehicle, making 3, 6, 8 wheeled vehicles     
-a possibility.
+
+It is planned that in the future a more dynamic system will make    
+use of _all_ wheel slots in a vehicle, making 3, 6, 8 or more wheeled    
+vehicles a possibility.
 
 Here a list of current fields a wheelslot config object should/can contain:
 - `x`, `y`, `z` - the position of the wheel (e.g. can be found out by creating    
