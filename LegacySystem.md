@@ -1,7 +1,7 @@
 The so called "LegacySystem" is currently the main entity system used    
 for land and water (and maybe someday air) vehicles in FVTM.
 
-It is based on an (maybe pretty old by now) _FlansMod_ branch.    
+It is based on an **old**(maybe pretty old by now) _FlansMod_ branch.    
 It went through many edits, improvements, extensions and other.    
 ~~For part when I looked recently into FM code I couldn't find similar stuff.~~    
 
