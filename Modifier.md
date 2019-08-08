@@ -9,7 +9,7 @@ JSON config: yes
 Modifiers are a new feature added in FVTM `3`!    
 _Currently FVTM uses the 4th prototype of the Attribute System._
 
-Modifiers can be appended to Attributes to change their value    
+Modifiers can be appended to [[Attribute]]s to change their value    
 and in effect change the vehicle's behaviour or appearance.
 
 Modifiers are created in a similar way as Attributes.    
