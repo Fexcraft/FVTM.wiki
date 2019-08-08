@@ -13,7 +13,7 @@ A Vehicle can store as many attributes as you give it.
 Some attributes can change the vehicle's behaviour,     
 some other are locked from direct modification and hold    
 a copy of the vehicle's current status (throttle/wheel rot),    
-and some are purely just there because ... you added them?
+and some are purely just there because ... 🤔 you added them?
 
 Besides the default attributes which any vehicle will have    
 for correct functionality by default, you can define your own.    
