@@ -22,7 +22,7 @@ use of _all_ wheel slots in a vehicle, making 3, 6, 8 wheeled vehicles
 a possibility.
 
 Here a list of current fields a wheelslot config object should/can contain:
-- `x`, `y`, `z` - the position of the wheel (e.g. can be defined by creating    
+- `x`, `y`, `z` - the position of the wheel (e.g. can be found out by creating    
 a "marker" in [FMT](https://github.com/Fexcraft/FMT-Standalone) in the central spot where the wheel would be mounted)    
 ![_Example Image_](https://cdn.discordapp.com/attachments/365628561819697162/609030431538544655/unknown.png)
 - `yrot` - optional, the wheel rotation on the Y axis,    
