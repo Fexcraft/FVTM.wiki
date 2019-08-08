@@ -56,3 +56,12 @@ category, it will not install elsewhere
 - `max` - the maximal value of the attribute (ignored for strings/bolleans)
 - `editable` - if the attribute is editable (ingame)
 - `seat` - optional, the seat the attribute is assigned to (ingame)
+
+### _Modifiers_
+Attributes can have [[Modifier]]s, those are added into the vehicle via [[Parts]].
+It happens in a similar manner as adding Attributes.
+
+Modifiers allow for example to rise a specific value when a part is installed.    
+One example is the weight modifier found in some parts of FVP (addonpack).    
+Once there is a new EntitySystem, weight of vehicles might/will matter more.    
+For more info on Modifiers check the [[Modifier]]s page!
