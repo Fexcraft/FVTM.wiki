@@ -31,3 +31,6 @@ The legacy system has a separate config data compound in vehicles!
 It's called [[LegacyData]] <- and on that page you'll find information    
 how to set it up. Mind you, a lot of the values are exactly as you'd    
 use them in Flansmod! _But that's a plus!_
+
+
+_tl;dr I got permission from flan and this cool_
