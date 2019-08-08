@@ -7,7 +7,8 @@ JSON config: yes
 ```
 
 Attributes are a new feature added in FVTM `3`!    
-_Currently FVTM uses the 4th prototype so far._    
+_Currently FVTM uses the 4th prototype so far._
+
 A Vehicle can store as many attributes as you give it.    
 Some attributes can change the vehicle's behaviour,     
 some other are locked from direct modification and hold    
