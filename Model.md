@@ -8,10 +8,10 @@ JSON config: no
 
 Models are an essential part of FVTM, without them, how would there    
 be vehicles? Generally as of writing this, these model base classes exists:
-- `VehicleModel` - for Vehicles
-- `PartModel` - for Parts
-- `ContainerModel` - for Containers
-- `RoadSignModel` - for Road Signs
+- `VehicleModel` - for Vehicles (example subclass in [FVP](https://github.com/Fexcraft/FVP/blob/master/src/main/java/net/fexcraft/mod/addon/fvp/models/vehicle/C10Model.java))
+- `PartModel` - for Parts (example subclass in [FVP](https://github.com/Fexcraft/FVP/blob/master/src/main/java/net/fexcraft/mod/addon/fvp/models/part/c10/C10Doors.java))
+- `ContainerModel` - for Containers (example subclass in [HCP](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/addons/hcp/models/container/StandardRefrigeratorContainer.java))
+- `RoadSignModel` - for Road Signs (example subclass in [FVTM](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/fvtm/model/block/RS_Octagon.java))
 
 All of them base on the same super class, so they share a lot in common.
 - - - - -
