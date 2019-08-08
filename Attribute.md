@@ -7,7 +7,7 @@ JSON config: yes
 ```
 
 Attributes are a new feature added in FVTM `3`!    
-_Currently FVTM uses the 4th prototype the the Attribute System._
+_Currently FVTM uses the 4th prototype of the Attribute System._
 
 A Vehicle can store as many attributes as you give it.    
 Some attributes can change the vehicle's behaviour,     
@@ -70,7 +70,7 @@ category, it will not install elsewhere
 - `seat` - optional, the seat the attribute is assigned to (ingame)
 
 ### _Modifiers_
-Attributes can have [[Modifier]]s, those are added into the vehicle via [[Parts]].    
+Attributes can have [[Modifier]]s, those are added into the vehicle via [[Part]]s.    
 It happens in a similar manner as adding Attributes.
 
 Modifiers allow for example to rise a specific value when a part is installed.    
