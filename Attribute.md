@@ -7,18 +7,52 @@ JSON config: yes
 ```
 
 Attributes are a new feature added in FVTM `3`!    
-_Currently FVTM uses the 4th prototype so far._
+_Currently FVTM uses the 4th prototype the the Attribute System._
 
 A Vehicle can store as many attributes as you give it.    
 Some attributes can change the vehicle's behaviour,     
 some other are locked from direct modification and hold    
-a copy of the vehicle's current status (throttle/wheel angle),    
+a copy of the vehicle's current status (throttle/wheel rot),    
 and some are purely just there because ... you added them?
 
 Besides the default attributes which any vehicle will have    
-for correct functionality, you can define your own. Do that    
-either in your Vehicle config directly or via Parts.
+for correct functionality by default, you can define your own.    
+Do that either in your Vehicle config directly or via Parts.    
+Also you can override default attributes in the vehicle config.
 
+Attributes are defined in a config in JSON Object, usually you    
+place those into an JSON array called "Attributes" in either    
+your Vehicle or Part Config file.
 
+**NOTE:** Currently it is possible to let parts have attributes    
+too, but it is considered to be removed, so do not get used to    
+it, or convince me they are useful for parts.
 
-#//TODO been still writing this
+Here an overview of the fields:
+- `id` - the ID of the attribute
+- `type` - the value type of your attribute, available ones are:
+  - `string`, `text` - the value of your attribute will be a java String
+  - `integer`, `number` - the value of your attribute will be a java Integer
+  - `float`, `double` - the value of you attribute will be a java Float
+  - `boolean`, `bool` - the value of your attribute will be a java Boolean
+  - there are unimplemented but planned types also
+    - `string_array`
+    - `boolean_array`
+    - `integer_array`
+    - `float_array`
+    - `object`
+- `target` - optional, the target of your attribute, in a vehicle config you can    
+skip this, in a part config you can fine tune the desired target as follows:
+  - `vehicle` - the attribute is targetted to the vehicle, **default**    
+it will apply to whichever vehicle you install this part
+  - `vehicle-<packid>:<vehicleid>` - the attribute is targetted to a specific    
+vehicle, it will not apply to another vehicle
+  - `self` - the attribute is targetted to the part itself, will apply    
+as soon as it is installed into a vehicle
+  - `part:category` - the attribute is targetted to a part under a specific   
+category, it will not install elsewhere
+- `value` - the default/initial value for the attribute, has to be of the correct type
+- `min` - the minimal value of the attribute (ignored for strings/booleans)
+- `max` - the maximal value of the attribute (ignored for strings/bolleans)
+- `editable` - if the attribute is editable (ingame)
+- `seat` - optional, the seat the attribute is assigned to (ingame)
