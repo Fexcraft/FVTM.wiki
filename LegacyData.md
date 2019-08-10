@@ -29,3 +29,4 @@ catenary vehicle or no (set to `true` if yes), use only one of them!
 - `RollLeftModifier` - optional, for air vehicles
 - `RollRightModifier` - optional, for air vehicles
 - `Drag` - optional, for air vehicles
+- `TrailerAdjustmentAxe` - optional, for trailers, default `1`
