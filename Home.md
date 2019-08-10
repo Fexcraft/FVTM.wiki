@@ -32,6 +32,7 @@ Afterwards:
 - [[Part]]
   - [[Part - Default Installation Handler]]
   - [[Part - Wheel Installation Handler]]
+  - [[Part - Connector Installation Handler]]
   - <-->
   - [[Part - Seats Function]]
   - [[Part - Wheel Function]]
