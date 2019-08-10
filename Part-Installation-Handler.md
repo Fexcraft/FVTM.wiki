@@ -48,3 +48,4 @@ OR
 Here a list of `default` handlers shipped with FVTM:
 - [[Part - Default Installation Handler]]
 - [[Part - Wheel Installation Handler]]
+- [[Part - Connector Installation Handler]]
