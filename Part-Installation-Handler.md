@@ -38,6 +38,11 @@ OR
         "Compatible": {}
     }
 }
+OR
+{
+    "__comment": "Part JSON file.",
+    "Installation": "com.domain.mypack.MyInstallationHandler.class"
+}
 ```
 
 Here a list of `default` handlers shipped with FVTM:
