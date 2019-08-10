@@ -47,7 +47,15 @@ you should specify them in the vehicle's config _here_
 - `LegacyData` - [[LegacyData]] compound, required for the default entity system
 - `Trailer` - (boolean) set to `true` if this is a TRAILER
 - `Wagon` - (boolean) alternative duplicate of `Trailer`
-- `Model` - the [[Model]], check the wiki page on how to define it
+- `Model` - the [[Model]], check the wiki page on how to define it\
+- `FrontConnector` - optional, front connector of the vehicle, to be able to be    
+coupled to another vehicle (usually used for rail vehicles only currently)    
+can be added either as object (e.g. `{ "x": 0, "y": 0, "z": 0 }` or array (e.g `[ 0, 0, 0 ]`)    
+_this value can be added via installable parts instead, see [[Part - Connector Installation Handler]]_
+- `RearConnector` - optional, rearconnector of the vehicle, to be able to be    
+coupled to another vehicle (e.g. for attaching trailers to it, or for rail vehicles)    
+can be added either as object (e.g. `{ "x": 0, "y": 0, "z": 0 }` or array (e.g `[ 0, 0, 0 ]`)    
+_this value can be added via installable parts instead, see [[Part - Connector Installation Handler]]_
 - - -
 This datatype creates _`an own`_ Item, as such you will need to create a ItemModel JSON and supply a texture,    
 this is a vanilla/forge process, as such customisation and other is not matter of FVTM.    
