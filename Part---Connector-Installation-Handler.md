@@ -28,6 +28,7 @@ Here an overview of the available fields:
 - `Removable` - (boolean) optional, if the part can be afterwards removed from the vehicle
 - `FrontConnector` - optional, json array with the x/y/z position values of the connector
 - `RearConnector` - optional, json array with the x/y/z position values of the connector
+- `Compatible` - optional, same as in [[Part - Default Installation Handler]]
 
 Note: if not specifying a rear or front connector in the installation handler    
 config, it will regard it that this part does not add that, this allows for parts    
