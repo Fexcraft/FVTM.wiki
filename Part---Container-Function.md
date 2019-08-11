@@ -5,8 +5,7 @@ Function: allows the part to give "container slots" to the vehicle, as result ma
 From FVTM: yes
 ```
 
-The _Container Function_ allows the part to include one more [[ContainerSlot]]    
-into a Vehicle.
+The _Container Function_ allows the part to include one more [[ContainerSlot]] into a Vehicle.
 
 Example config:
 ```json
