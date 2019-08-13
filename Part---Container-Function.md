@@ -23,4 +23,4 @@ to only accept containers of this type
 - `length` - "length" of the slot, e.g. 12 long slot can fit 2 `MEDIUM`(6) containers    
 6 long slot can fit 3 `TINY`(2) containers but not a `LARGE`(12) one
 - `rot` - optional, the container's rotation in degrees, default `0`
-- `name` - unique id/name for the slot
+- ~~`name` - unique id/name for the slot~~ _obsolete, id is automatically the part category_
