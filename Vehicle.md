@@ -56,6 +56,17 @@ _this value can be added via installable parts instead, see [[Part - Connector I
 coupled to another vehicle (e.g. for attaching trailers to it, or for rail vehicles)    
 can be added either as object (e.g. `{ "x": 0, "y": 0, "z": 0 }` or array (e.g `[ 0, 0, 0 ]`)    
 _this value can be added via installable parts instead, see [[Part - Connector Installation Handler]]_
+- `PreInstalled` - optional, object with parts (categories) listed and the to-be-installed part    
+into them once the vehicle is created, example:
+  ```json
+  "PreInstalled":{
+      "hood": "mypack:car_hood",
+      "engine": "gep:diesel_engine",
+      "something": "somepack:part_id"
+  }
+  ```
+  Note: this will _attempt to install_ the part, so if the part wouldn't install in normal    
+  circumstances (e.g. not marked as compatible with the vehicle) it will not install here either.
 - - -
 This datatype creates _`an own`_ Item, as such you will need to create a ItemModel JSON and supply a texture,    
 this is a vanilla/forge process, as such customisation and other is not matter of FVTM.    
