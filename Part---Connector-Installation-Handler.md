@@ -26,8 +26,18 @@ Example config:
 Here an overview of the available fields:
 - `Handler` - the id of the wanted handler, it is `connector`
 - `Removable` - (boolean) optional, if the part can be afterwards removed from the vehicle
-- `FrontConnector` - optional, json array with the x/y/z position values of the connector
-- `RearConnector` - optional, json array with the x/y/z position values of the connector
+- `Front` - optional, json array with the x/y/z position values of the connector,    
+alternatively if you want to support more vehicles with varying connector positions    
+make it an json _object_ instead with key/arrays, e.g. _see example at **Rear**_
+- `Rear` - optional, json array with the x/y/z position values of the connector,    
+alternatively if you want to support more vehicles with varying connector positions    
+make it an json _object_ instead with key/arrays, e.g. (example from FVP)    
+  ```json
+  "Rear": {
+      "fvp:t1p": [ -100.5, 2, 0.5 ],
+      "fvp:ot1": [ -80.5, 2, 0.5 ] 
+  }
+  ```
 - `Compatible` - optional, same as in [[Part - Default Installation Handler]]
 
 Note: if not specifying a rear or front connector in the installation handler    
