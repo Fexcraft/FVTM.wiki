@@ -12,6 +12,7 @@ be vehicles? Generally as of writing this, these model base classes exists:
 - `PartModel` - for Parts (example subclass in [FVP](https://github.com/Fexcraft/FVP/blob/master/src/main/java/net/fexcraft/mod/addon/fvp/models/part/c10/C10Doors.java))
 - `ContainerModel` - for Containers (example subclass in [HCP](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/addons/hcp/models/container/StandardRefrigeratorContainer.java))
 - `RoadSignModel` - for Road Signs (example subclass in [FVTM](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/fvtm/model/block/RS_Octagon.java))
+- `BlockModel` - for [[Block]]s
 
 All of them base on the same super class, so they share a lot in common.
 - - - - -
