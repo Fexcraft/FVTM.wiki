@@ -3,6 +3,7 @@ _Creatables_
   - [[Vehicle Script]]
 - [[Part]]
 - [[Material]]
+- [[Block]]
 - [[Fuel]]
 - [[RoadSign]]
 - [[Container]]
