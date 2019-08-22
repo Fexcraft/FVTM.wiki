@@ -42,6 +42,7 @@ Afterwards:
   - [[Part - Container Function]]
 - [[Material]]
 - [[Consumable]] (Food, Beverages)
+- [[Block]]
 - [[Fuel]]
 - [[RoadSign]]
 - [[Container]] (shipping)
