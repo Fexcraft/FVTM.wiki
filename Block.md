@@ -59,7 +59,7 @@ example usage:
 - `MapColor` - optional, the _MapColor_ for this block, check vanilla mapcolor for info
 - `Hardness` - optional, see vanilla block hardness
 - `LightLevel` - optional, see vanilla light level
-- `Resistance` - optional, see vanill explosion resistance
+- `Resistance` - optional, see vanilla explosion resistance
 - `LightOpacity` - optional, see vanilla light opacity
 - `HarverestToolClass` - optional, e.g. `pickaxe`, `axe`, see vanilla
 - `HarverestToolLevel` - optional, see vanilla
