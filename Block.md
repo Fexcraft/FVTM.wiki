@@ -39,7 +39,8 @@ Here the overview of the Fields in a block json config file:
 - `MaxItemStackSize` - optional, max item stack size of this block's item
 - `ItemBurnTime` - optional, burn time of this block's item (in ticks)
 - `OreDictionary` - optional registration into the Forge OreRegistry
-- `Model` - the [[Model]], check the wiki page on how to define it
+- `Model` - the [[Model]], check the wiki page on how to define it,    
+do not add this field, or set as `"null"` to use vanilla JSON models
 - `AABBs` - optional, object with _AlisAlignedBB(s)_ listed for the block's    
 states, if leaving this out, the block will be a FULL BLOCK by default,    
 example usage:
