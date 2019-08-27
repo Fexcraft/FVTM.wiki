@@ -22,6 +22,8 @@ confirmed to be fully working and tested. Here a list of all though:
   - can be modelled and exported from [FMT-Standalone](https://github.com/Fexcraft/FMT-Standalone)
   - models can be made in **SMP Modelling Toolbox 2** too, afterwards quickly    
 imported into FMT and exported to FVTM format
+    - models can be also manually converted from flans/smp format into fvtm if    
+desired so, details on how to - on request (e.g. discord)
   - ***this format requires a model to be compiled***, since it's java
 - `JTMT v.2` - a format closely related to the FVTM one, and can be parsed to exactly that.
   - can be modelled and exported from  [FMT-Standalone](https://github.com/Fexcraft/FMT-Standalone)
