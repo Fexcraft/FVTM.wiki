@@ -68,6 +68,9 @@ example usage:
 upon collision, and how much (float value), like cactuses
 - `WebLike` - optional, if the player/entity should be slowed down like    
 by a (vanilla) cobweb block
+- `FullBlock` - optional, if this is a full 1x1x1 block, default `true`
+- `FullCube` - optional, if this is a "solid" block (see vanilla), default `true`,
+- `Opaque` - optional, default `false`
 - - -
 This datatype creates _`an own`_ Item, as such you will need to create a ItemModel JSON and supply a texture,    
 this is a vanilla/forge process, as such customisation and other is not matter of FVTM.    
