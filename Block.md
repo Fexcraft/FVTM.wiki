@@ -52,7 +52,10 @@ example usage:
   ```
   The pattern is `[ x0, y0, z0, x1, y1, z1 ] `, first the lower corner then    
   the upper corner. **NOTE** You can just set a "normal" one and it will    
-  apply to any state, or states which are not defined.
+  apply to any state, or states which are not defined.    
+  **NEW**: you can set alternative AABBs for collision or selection, just    
+  prepend "selection#" or "collision#"! Examples:    
+  `"selection#normal":[]`, `"collision#facing=south":[]`
 - `BlockType` - the _BlockType_ for this block, general behaviour and such    
   - `GENERIC_4ROT` - normal block, with 4 rotations (north/west/south/east)
   - `GENERIC_16ROT` - normal block, with 16 rotations (similar to signs)
