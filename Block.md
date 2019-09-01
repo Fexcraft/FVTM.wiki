@@ -63,7 +63,11 @@ example usage:
 - `Resistance` - optional, see vanilla explosion resistance
 - `LightOpacity` - optional, see vanilla light opacity
 - `HarverestToolClass` - optional, e.g. `pickaxe`, `axe`, see vanilla
-- `HarverestToolLevel` - optional, see vanilla
+- `HarverestToolLevel` - optional, see vanilla,
+- `CollisionDamage` - optional, if a player/entity should receive damage    
+upon collision, and how much (float value), like cactuses
+- `WebLike` - optional, if the player/entity should be slowed down like    
+by a (vanilla) cobweb block
 - - -
 This datatype creates _`an own`_ Item, as such you will need to create a ItemModel JSON and supply a texture,    
 this is a vanilla/forge process, as such customisation and other is not matter of FVTM.    
