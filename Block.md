@@ -40,7 +40,8 @@ Here the overview of the Fields in a block json config file:
 - `ItemBurnTime` - optional, burn time of this block's item (in ticks)
 - `OreDictionary` - optional registration into the Forge OreRegistry
 - `Model` - the [[Model]], check the wiki page on how to define it,    
-do not add this field, or set as `"null"` to use vanilla JSON models
+do not add this field, or set as `"null"` to use vanilla JSON models    
+note that you need to make an own blockstate file then too
 - `AABBs` - optional, object with _AlixAlignedBB(s)_ listed for the block's    
 states, if leaving this out, the block will be a FULL BLOCK by default,    
 example usage:
@@ -59,6 +60,8 @@ example usage:
 - `BlockType` - the _BlockType_ for this block, general behaviour and such    
   - `GENERIC_4ROT` - normal block, with 4 rotations (north/west/south/east)
   - `GENERIC_16ROT` - normal block, with 16 rotations (similar to signs)
+  - `GENERIC_ROAD` - normal block, with 16 heights,    
+similar to FVTM Asphalt and usable as replacement
 - `Material` - optional,  the _Material_ for this block, check vanilla materials for info
 - `MapColor` - optional, the _MapColor_ for this block, check vanilla mapcolor for info
 - `Hardness` - optional, see vanilla block hardness
