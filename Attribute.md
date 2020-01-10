@@ -47,7 +47,8 @@ Here an overview of the fields:
   - `integer`, `number` - the value of your attribute will be a java Integer
   - `float`, `double` - the value of you attribute will be a java Float
   - `boolean`, `bool` - the value of your attribute will be a java Boolean
-  - `tristate`, `ternary` - the value of your attribute will be a java Boolean with optional `null` value as third state
+  - `tristate`, `ternary` - the value of your attribute will be a java Boolean    
+  with optional `null` value as third state, an example usage of this is the default `turn_lights` attribute of cars
   - there are unimplemented but planned types also
     - `string_array`
     - `boolean_array`
