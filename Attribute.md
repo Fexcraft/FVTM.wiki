@@ -85,6 +85,8 @@ category, it will not install elsewhere
   - some fine example in the [FVP C11](https://github.com/Fexcraft/FVP/blob/master/src/main/resources/assets/fvp/config/vehicles/C11.vehicle) Config!
   - note: "x/y/z" is the position, as a marker in FMT or rotation point of a box would indicate,    
   and the "size" is a "radius" for the bounding box around the x/y/z.
+  - **unimplemented/planned**: add before the "value" field `external-`, e.g. `external-false`
+  to make the attribute accessible for players not sitting inside the vehicle
 
 ### _Modifiers_
 Attributes can have [[Modifier]]s, those are added into the vehicle via [[Part]]s.    
