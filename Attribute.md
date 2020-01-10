@@ -68,6 +68,21 @@ category, it will not install elsewhere
 - `max` - the maximal value of the attribute (ignored for strings/bolleans)
 - `editable` - if the attribute is editable (ingame)
 - `seat` - optional, the seat the attribute is assigned to (ingame)
+- `hitbox` - optional, makes the attribute toggable "physically" by the driver/passenger
+  - can either have a single defined position, for any value, e.g.:
+    `"hitbox": [ x, y, z, size ] `
+  - or be different for specific attribute values, ("default" being the universal/fallback one)
+    ```
+    "hitbox":{
+      "true": [ x, y, z, size ],
+      "false": [ x, y, z, size ],
+      "custom_string_value": [ x, y, z, size ],
+      "default": [ x, y, z, size ]
+    }
+    ```
+  - some fine example in the [FVP C11](https://github.com/Fexcraft/FVP/blob/master/src/main/resources/assets/fvp/config/vehicles/C11.vehicle) Config!
+  - note: "x/y/z" is the position, as a marker in FMT or rotation point of a box would indicate,    
+  and the "size" is a "radius" for the bounding box around the x/y/z.
 
 ### _Modifiers_
 Attributes can have [[Modifier]]s, those are added into the vehicle via [[Part]]s.    
