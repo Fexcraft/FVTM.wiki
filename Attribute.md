@@ -87,6 +87,9 @@ category, it will not install elsewhere
   and the "size" is a "radius" for the bounding box around the x/y/z.
   - **unimplemented/planned**: add before the "value" field `external-`, e.g. `external-false`
   to make the attribute accessible for players not sitting inside the vehicle
+  - **number attributes**, for number type (integer/float) attribute use the following    
+  values: `"hitbox": [ x, y, z, size, increase_by, decrease_by, reset_value ]`,
+  I hope they are self-explaining. (implemented v. 3.2.41)
 
 ### _Modifiers_
 Attributes can have [[Modifier]]s, those are added into the vehicle via [[Part]]s.    
