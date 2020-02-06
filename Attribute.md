@@ -89,7 +89,8 @@ category, it will not install elsewhere
   to make the attribute accessible for players not sitting inside the vehicle
   - **number attributes**, for number type (integer/float) attribute use the following    
   values: `"hitbox": [ x, y, z, size, increase_by, decrease_by, reset_value ]`,    
-  I hope they are self-explaining. (implemented v. 3.2.41)
+  I hope they are self-explaining. (implemented v. 3.2.40b/41)    
+- `external` - if the attribute is to be accessed from outside (not passender/driver), default `false`
 
 ### _Modifiers_
 Attributes can have [[Modifier]]s, those are added into the vehicle via [[Part]]s.    
