@@ -67,7 +67,7 @@ as soon as it is installed into a vehicle
 category, it will not install elsewhere
 - `value` - the default/initial value for the attribute, has to be of the correct type
 - `min` - the minimal value of the attribute (ignored for strings/booleans)
-- `max` - the maximal value of the attribute (ignored for strings/bolleans)
+- `max` - the maximal value of the attribute (ignored for strings/booleans)
 - `editable` - if the attribute is editable (ingame)
 - `seat` - optional, the seat the attribute is assigned to (ingame)
 - `hitbox` - optional, makes the attribute toggable "physically" by the driver/passenger
@@ -85,8 +85,8 @@ category, it will not install elsewhere
   - some fine example in the [FVP C11](https://github.com/Fexcraft/FVP/blob/master/src/main/resources/assets/fvp/config/vehicles/C11.vehicle) Config!
   - note: "x/y/z" is the position, as a marker in FMT or rotation point of a box would indicate,    
   and the "size" is a "radius" for the bounding box around the x/y/z.
-  - **unimplemented/planned**: add before the "value" field `external-`, e.g. `external-false`
-  to make the attribute accessible for players not sitting inside the vehicle
+  - add before the "value" field `external-`, e.g. `external-false` to make the attribute accessible    
+  for players not sitting inside the vehicle (implemented v. 3.2.41)    
   - **number attributes**, for number type (integer/float) attribute use the following    
   values: `"hitbox": [ x, y, z, size, increase_by, decrease_by, reset_value ]`,    
   I hope they are self-explaining. (implemented v. 3.2.40b/41)    
