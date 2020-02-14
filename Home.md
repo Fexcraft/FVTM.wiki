@@ -73,6 +73,7 @@ You can start over there: [[Setting Up]]
 ### Other things:
 - [[RGB]]
 - [[Attribute]]
+  - [[Default Attributes]]
   - [[Modifier]]
 - [[WheelSlot]]
 - [[ContentFilter]]
