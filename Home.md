@@ -60,7 +60,7 @@ You can start over there: [[Setting Up]]
 - Common System Components
   - [[SwivelPoint]]s - swivel/rotation/pivot points
   - [[Seat]]s - positions at which players or entities can sit/stand in the vehicle
-  - [[WheelSlot]]
+  - [[WheelSlot]]s - positional slots for installable wheels
 - [[LegacySystem]] - basic system for **LAND** and **WATER** vehicles, eventually for **AIR/PLANE** vehicles.
   - [[LegacyData]] (vehicle config)
 - [[RailSystem]] - an unique FVTM **RAIL** vehicle system.
