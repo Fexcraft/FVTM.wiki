@@ -90,7 +90,7 @@ category, it will not install elsewhere
   - **number attributes**, for number type (integer/float) attribute use the following    
   values: `"hitbox": [ x, y, z, size, increase_by, decrease_by, reset_value ]`,    
   I hope they are self-explaining. (implemented v. 3.2.40b/41)    
-- `external` - optional, if the attribute is to be accessed from outside (not passender/driver), default `false`
+- `external` - if the attribute is to be accessed from outside (not passender/driver), default `false`
 - `hitbox-rot_point` - optional, [[SwivelPoint]] this hitbox is based on, default: `vehicle`
   - if specifying a single boolean value, it's for both internal and external hitboxes
   - if specifying two booleans in an array, first is for internal and second for external hitboxes
