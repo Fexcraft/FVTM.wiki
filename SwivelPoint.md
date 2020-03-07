@@ -1,0 +1,26 @@
+```yml
+# Feature Overview
+Kind: Swivel / Rotation Point
+Extendable: no
+JSON based: no
+JSON config: yes
+```
+
+Swivel (or Rotation) Point is a new feature added in FVTM 3.3.x!     
+It allows to define rotable (and translate-able) "spots" on your vehicle, and you    
+you assign seats, attributes and parts to it!    
+They will render/move/work accordingly to the point's position and rotation.
+
+New Swivel/Rotation points can be added to a vehicle via the Vehicle Config directly or Part Configs.
+
+
+Here a list of current fields a swivel/rotation point config object should/can contain:
+- `id` - **unique** id of the point, make sure to have no duplicates and also do not    
+call it "vehicle", that one is reserved for the vehicle itsefl!
+- `parent` - id of the parent point, if left out it defaults to the vehicle
+- `pos` - the initial position of the point, relatively to it's parent, JSON Array
+- `yaw` - optional, initial "yaw" of the point *
+- `pitch` - optional, initial "pitch" of the point*
+- `roll` - optional, initial "roll" of the point*
+
+\* = feature still in testing/adjustment, values subject to change
