@@ -64,5 +64,5 @@ Here an overview of the available fields:
     - `parts` - an string array with required part categories
 - `SwivelPoint` - **optional**, the [[SwivelPoint]] this part will be "mounted" on,    
 the offset set earlier will apply to the swivel point instead of vehicle, `default: vehicle`,    
-falls back to vehicle if the swivel point is absent.
+falls back to vehicle if the swivel point is absent
 - `SwivelPointRequired` - **optional**, if the specified [[SwivelPoint]] is required, if absent the part will not install
