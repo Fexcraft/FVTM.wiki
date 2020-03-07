@@ -16,10 +16,10 @@ New Swivel/Rotation points can be added to a vehicle via the Vehicle Config dire
 
 Here a list of current fields a swivel/rotation point config object should/can contain:
 - `id` - **unique** id of the point, make sure to have no duplicates and also do not    
-call it "vehicle", that one is reserved for the vehicle itsefl!
+call it "vehicle", that one is reserved for the vehicle itself!
 - `parent` - id of the parent point, if left out it defaults to the vehicle
 - `pos` - the initial position of the point, relatively to it's parent, JSON Array
-- `yaw` - optional, initial "yaw" of the point *
+- `yaw` - optional, initial "yaw" of the point*
 - `pitch` - optional, initial "pitch" of the point*
 - `roll` - optional, initial "roll" of the point*
 
