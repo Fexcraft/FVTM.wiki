@@ -8,7 +8,7 @@ JSON config: yes
 
 Swivel (or Rotation) Point is a new feature added in FVTM 3.3.x!     
 It allows to define rotable (and translate-able) "spots" on your vehicle, and you    
-you assign seats, attributes and parts to it!    
+can assign seats, attributes and parts to it!    
 They will render/move/work accordingly to the point's position and rotation.
 
 New Swivel/Rotation points can be added to a vehicle via the Vehicle Config directly or Part Configs.
