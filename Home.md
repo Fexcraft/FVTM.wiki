@@ -59,6 +59,7 @@ You can start over there: [[Setting Up]]
 ### Entity/Physics Systems:
 - Common System Components
   - [[SwivelPoint]]s - swivel/rotation/pivot points
+  - [[Seat]]s - positions at which players or entities can sit/stand in the vehicle
 - [[LegacySystem]] - basic system for **LAND** and **WATER** vehicles, eventually for **AIR/PLANE** vehicles.
   - [[LegacyData]] (vehicle config)
 - [[RailSystem]] - an unique FVTM **RAIL** vehicle system.
