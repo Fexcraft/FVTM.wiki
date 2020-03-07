@@ -40,3 +40,4 @@ Here an overview of the available fields:
   - `max_pitch` - optional, max passenger view rotation pitch
   - `sitting` - (boolean) optional, if the passenger should be displayed    
 as "sitting" or "standing" on this seat, `false` by default
+  - `rot_point` - optional, id of the [[SwivelPoint]] to assign this seat to, default:vehicle
