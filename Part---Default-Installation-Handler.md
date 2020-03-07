@@ -49,9 +49,9 @@ Here an overview of the available fields:
 (each a JSON object)
   - e.g. `{ "vehicle": "<packid>:<vehicleid>", "x": x, "y": y, "z": z}`
     - `vehicle` - the unique id of the vehicle
-    - `x` - x coordinate of the seat, may/can be `0`
-    - `y` - y coordinate of the seat, may/can be `0`
-    - `z` - z coordinate of the seat, may/can be `0`
+    - `x` - x coordinate of the part, may/can be `0`
+    - `y` - y coordinate of the part, may/can be `0`
+    - `z` - z coordinate of the part, may/can be `0`
 - `Incompatible` - **optional**, this is an JSON array with the incompable parts per vehicle listed    
 (each a JSON object)
   - e.g. `{ "vehicle": "<packid>:<vehicleid>", "parts": [ "categories", "here" ] }`
