@@ -21,6 +21,28 @@ call it "vehicle", that one is reserved for the vehicle itself!
 - `pos` - the initial position of the point, relatively to it's parent, JSON Array
 - `yaw` - optional, initial "yaw" of the point*
 - `pitch` - optional, initial "pitch" of the point*
-- `roll` - optional, initial "roll" of the point*
+- `roll` - optional, initial "roll" of the point*,
+- `movers` - optional, json object OR json array with a list of "movers", example:
+  ```
+  "movers":{
+    "custom_attribute_id":"axis",  //simple automatic mover aligning the specific axis to the attribute value
+    "control_lever_20":"x",
+    "steering_lever_12": "yaw",
+    "class": "com.mypackage.mypack.CustomMover.class",  //reference a custom mover implementation
+  }
+  OR
+  "movers":[
+    {
+      "attribute": "custom_attr_19",
+      "var": "y"
+    },
+    {
+      "class": "net.somepack.movers.MyCustomMover.class",
+      "mydata": 1212323,
+      "other": false, // custom data for the custom class
+      "speed": 23.5
+    }
+  ]
+  ```
 
 \* = feature still in testing/adjustment, values subject to change
