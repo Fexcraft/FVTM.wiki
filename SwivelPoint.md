@@ -34,13 +34,14 @@ call it "vehicle", that one is reserved for the vehicle itself!
   "movers":[
     {
       "attribute": "custom_attr_19",
-      "var": "y"
+      "var": "y",
+      "speed": 0.25 // alignment speed, only avaible when using this config type
     },
     {
       "class": "net.somepack.movers.MyCustomMover.class",
       "mydata": 1212323,
       "other": false, // custom data for the custom class
-      "speed": 23.5
+      "some_other": 23.5
     }
   ]
   ```
