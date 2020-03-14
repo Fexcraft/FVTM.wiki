@@ -24,3 +24,4 @@ to only accept containers of this type
 6 long slot can fit 3 `TINY`(2) containers but not a `LARGE`(12) one
 - `rot` - optional, the container's rotation in degrees, default `0`
 - ~~`name` - unique id/name for the slot~~ _obsolete, id is automatically the part category_
+- `rot_point` - optional, id of the [[SwivelPoint]] to assign this container slot to, default:vehicle
