@@ -41,3 +41,5 @@ Here an overview of the available fields:
   - `sitting` - (boolean) optional, if the passenger should be displayed    
 as "sitting" or "standing" on this seat, `false` by default
   - `rot_point` - optional, id of the [[SwivelPoint]] to assign this seat to, default:vehicle
+  - `no_first_person` - optional, disable "first person view" while in a vehicle
+  - `no_third_person` - optional, disable "third person view" while in a vehicle
