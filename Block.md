@@ -34,8 +34,10 @@ Here the overview of the Fields in a block json config file:
 - `Textures` - optional array of [[NamedResourceLocation]]s - the vehicle's textures
 - `Primary` - optional, default primary [[RGB]] color
 - `Secondary` - optional, default secondary [[RGB]] color
-- `Functional` - optional, default false, if this block is _functional_
-- `Decoration` - optional, default true, if this block is a decorational one
+- ~~`Functional` - optional, default false, if this block is _functional_~~
+- ~~`Decoration` - optional, default true, if this block is a decorational one~~
+  - both will be removed next version, a block is functional automatically by being    
+a multi-block, opposite otherwise
 - `MaxItemStackSize` - optional, max item stack size of this block's item
 - `ItemBurnTime` - optional, burn time of this block's item (in ticks)
 - `OreDictionary` - optional registration into the Forge OreRegistry
