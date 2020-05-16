@@ -38,7 +38,7 @@ Here the overview of the Fields in a block json config file:
 - ~~`Decoration` - optional, default true, if this block is a decorational one~~
   - both will be removed next version, a block is functional automatically by being    
 a multi-block, opposite otherwise
-- `MultiBlock` - optional, declares this as a multiblock, see [[MultiBlock]]
+- `MultiBlock` - optional, declares this as a multi-/functional-block, see [[MultiBlock]]
 - `MaxItemStackSize` - optional, max item stack size of this block's item
 - `ItemBurnTime` - optional, burn time of this block's item (in ticks)
 - `OreDictionary` - optional registration into the Forge OreRegistry
