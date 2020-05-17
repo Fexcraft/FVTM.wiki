@@ -39,6 +39,8 @@ Here the overview of the Fields in a block json config file:
   - both will be removed next version, a block is functional automatically by being    
 a multi-block, opposite otherwise
 - `MultiBlock` - optional, declares this as a multi-/functional-block, see [[MultiBlock]]
+- `MultiSubBlock` - optional, declares this block which is NOT a core (for a core block    
+use `MultiBlock` value) to require a TileEntity, to e.g. give access to an inventory.
 - `MaxItemStackSize` - optional, max item stack size of this block's item
 - `ItemBurnTime` - optional, burn time of this block's item (in ticks)
 - `OreDictionary` - optional registration into the Forge OreRegistry
