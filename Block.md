@@ -82,7 +82,9 @@ upon collision, and how much (float value), like cactuses
 by a (vanilla) cobweb block
 - `FullBlock` - optional, if this is a full 1x1x1 block, default `true`
 - `FullCube` - optional, if this is a "solid" block (see vanilla), default `true`,
-- `Opaque` - optional, default `false`
+- `Opaque` - optional, default `false`,
+- `Invisible` - optional, makes the model not render / no model, default `false`    
+  (may be useful for MultiBlock sub-blocks)
 - - -
 This datatype creates _`an own`_ Item, as such you will need to create a ItemModel JSON and supply a texture,    
 this is a vanilla/forge process, as such customisation and other is not matter of FVTM.    
