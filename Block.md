@@ -10,7 +10,7 @@ Model location: net.fexcraft.mod.addon.<packid>.models.block.<here> OR CUSTOM
 ```
 
 Blocks have 2 main features in FVTM. One is being decoration and the     
-other is being _functional_, that means.. **Mashines** in most cases.
+other is being _functional_, that means.. **Machines** in most cases.
 
 While the "functional" part has to be implemented yet you can already    
 create decorational blocks, see the info bellow!
