@@ -43,10 +43,14 @@ You can start over there: [[Setting Up]]
 - [[Material]]
 - [[Consumable]] (Food, Beverages)
 - [[Block]]
+  - [[MultiBlock]]
+  - [[BlockScript]]
+     - [[CraftBlockScript]]
 - [[Fuel]]
 - [[RoadSign]]
 - [[Container]] (shipping)
 - [[RailGauge]]
+- [[Recipes]] (for machines/multiblocks)
 
 ### Things which require code or compiling:
 - [[Model]]s
