@@ -44,8 +44,6 @@ You can start over there: [[Setting Up]]
 - [[Consumable]] (Food, Beverages)
 - [[Block]]
   - [[MultiBlock]]
-  - [[BlockScript]]
-     - [[CraftBlockScript]]
 - [[Fuel]]
 - [[RoadSign]]
 - [[Container]] (shipping)
@@ -59,6 +57,8 @@ You can start over there: [[Setting Up]]
 - [[Vehicle Script]]s
 - [[Part Installation Handler]] (custom)
 - [[Part Function]] (custom)
+- [[BlockScript]]s
+  - [[CraftBlockScript]] (custom extension)
 
 ### Entity/Physics Systems:
 - Common System Components
