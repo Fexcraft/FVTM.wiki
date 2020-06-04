@@ -111,3 +111,5 @@ Json Object entry of the Block config:
   - //TODO
 - `ScriptData` - optional/depends on script, custom json data to be passed to    
   the script, may differ on script, not always same, not always required possibly.
+- `Tickable` - optional, default false, if this multiblock compound should have a    
+ tickable core TileEntity, beware every such core block will tick every server tick.
