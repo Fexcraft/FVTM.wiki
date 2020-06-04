@@ -44,6 +44,7 @@ You can start over there: [[Setting Up]]
 - [[Consumable]] (Food, Beverages)
 - [[Block]]
   - [[MultiBlock]]
+    - [[CraftBlockScript]] (default impl)
 - [[Fuel]]
 - [[RoadSign]]
 - [[Container]] (shipping)
