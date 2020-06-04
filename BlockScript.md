@@ -7,7 +7,7 @@ JSON config: yes
 ```
 
 "BlockScripts" are optional instances of custom "classes" stored in MultiBlocks
-_(See [BlockScript.class](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/fvtm/data/block/BlockScript.java)_
+_(See [BlockScript.class](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/fvtm/data/block/BlockScript.java))_
 
 Current methods:
 - `read` - called when the multiblock's data is read, should read script data
