@@ -12,8 +12,10 @@ Model location: net.fexcraft.mod.addon.<packid>.models.block.<here> OR CUSTOM
 Blocks have 2 main features in FVTM. One is being decoration and the     
 other is being _functional_, that means.. **Machines** in most cases.
 
-While the "functional" part has to be implemented yet you can already    
-create decorational blocks, see the info bellow!
+~~While the "functional" part has to be implemented yet you can already    
+create decorational blocks, see the info bellow!~~    
+The functional part has been implemented, better then before.    
+**After** reading through **this** page check out [[MultiBlock]]!
 
 **NOTE:** FVTM provides a few base behaviours for decorational blocks.    
 It is not intended to add new base classes for any possible smallest    
