@@ -98,7 +98,7 @@ Json Object entry of the Block config:
           "side": "SOUTH",
           "target": "tank"
       }
-  }
+  ]
   ```
   - `block` is the same as for triggers
   - `side` almost like `hitbox` for triggers, but accepts only side values    
