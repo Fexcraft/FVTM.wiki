@@ -7,7 +7,7 @@ JSON config: yes
 ```
 
 "MultiBlock" is an additional data compound a FVTM Block can hold.    
-It contains data for the Block to be _functional_.
+It contains data for the Block to be _functional_.    
 And as the name states, it allows you to place compounds of Blocks!
 
 As usual a few examples can be found at [GEP](https://github.com/Fexcraft/FVTM/tree/1.12.2/src/main/resources/assets/gep/config/blocks).
