@@ -20,7 +20,7 @@ is "triggered" by a player when interacting with a block of this multi compound
 
 When a MultiBlock is marked as "Tickable" you have to option to execute custom    
 code every tick in your script, and create for example more advanced machines    
-then for example the default pre-shipped scripts offer.
+than (for example) the default pre-shipped scripts offer to make.
 
 Here a list of pre-made scripts:
 - [[CraftBlockScript]] - semi-advanced script to setup automatic crafting blocks    
