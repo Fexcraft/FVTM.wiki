@@ -16,7 +16,7 @@ Includes:
 - support for recipes "consuming" custom values
 - support for recipes putting items/fluids into multiple inventories
 - support for recipes with "alternative" input (see vanilla "ingredient")
-- support for recipes with `OreDictionary` input
+- support for recipes with `OreDictionary` input    
 Limitations:
 - the code is kept relatively simple, please don't add multiple times the same ingredient    
   - consider to split across inventories if you must
