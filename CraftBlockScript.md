@@ -16,14 +16,19 @@ Includes:
 - support for recipes "consuming" custom values
 - support for recipes putting items/fluids into multiple inventories
 - support for recipes with "alternative" input (see vanilla "ingredient")
-- support for recipes with `OreDictionary` input    
+- support for recipes with `OreDictionary` input
+
 Limitations:
 - the code is kept relatively simple, please don't add multiple times the same ingredient    
   - consider to split across inventories if you must
   - try to stack them instead,    
   - same with output
 
+- - - - 
+
 The CraftBlockScript can be extended! Just remember about `super` calls!
+
+- - - - 
 
 Config (when using default implementation):
 - `auto_recipe_chooser` - if a recipe should be choosen automatically when there is none    
