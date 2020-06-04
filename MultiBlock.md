@@ -6,7 +6,7 @@ JSON based: no
 JSON config: yes
 ```
 
-"MultiBlock" is an additional data compound a FVTM Block can hold.    
+"MultiBlock" is an additional data compound a FVTM [[Block]] can hold.    
 It contains data for the Block to be _functional_.    
 And as the name states, it allows you to place compounds of Blocks!
 
