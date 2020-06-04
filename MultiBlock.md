@@ -57,6 +57,7 @@ Json Object entry of the Block config:
     and unless specified as such they will not have them
   - if you want a sub-block to have an accesible inventory by pipes,    
     it does need a TileEntity
+  - the core block always has a TileEntity, this cannot be changed
 - `Triggers` - optional, json array, a list of "triggers" to tell the block    
   what to do when a player interacts with it, you can either open an inventory    
   or redirect it as specific call into the BlockScript (if the multiblock    
