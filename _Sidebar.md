@@ -4,11 +4,13 @@ _Creatables_
 - [[Part]]
 - [[Material]]
 - [[Block]]
+  - [[MultiBlock]]
 - [[Fuel]]
 - [[RoadSign]]
 - [[Container]]
 - [[Attribute]]s
   - [[Modifier]]s
 - [[Model]]s
+- [[Recipes]]
 
 [[Home]]
