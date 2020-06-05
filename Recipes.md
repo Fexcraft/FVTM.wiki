@@ -10,7 +10,7 @@ Model location: none
 ```
 
 The Goal of Recipes is to make various things _craftable in survival mode_.    
-These are the currently supported Recipe types in FVTM
+These are the currently supported Recipe types in FVTM:
 - `FCL BluePrintTable Recipe`
   - basic recipe type that takes a defined amount of input items and returns    
   one (or more if selected in the gui) output item
@@ -18,6 +18,8 @@ These are the currently supported Recipe types in FVTM
   - basic up to advanced recipes for multiblocks using the craftblockscript    
   - the input/output/consumtion/etc may vary depending on the target block
 
+For vanilla crafting recipes (crafting table, furnace) see how they are handled    
+in vanilla/forge, FVTM does not handle these as forge/vanilla does that.
 
 Some examples are as usual at [GEP](https://github.com/Fexcraft/FVTM/tree/1.12.2/src/main/resources/assets/gep/config/recipes)!
 - - -
