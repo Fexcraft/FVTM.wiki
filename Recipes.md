@@ -79,5 +79,5 @@ And in case you  want to make a CraftBlockScript Recipe:
 
 
 - - -
-This datatype **does NOT** create an own item.
+This datatype **does NOT** create an own item.    
 It's only scope is to provide crafting data to use in survival.
