@@ -43,4 +43,6 @@ limiting values, use `min_width` or `max_width` settings
 - `min_width` - optional, sets the minimal width allowed for wheel installation
 - `max_width` - optional, sets the maxial width allowed for wheel installation
 - `steering` - optional, if this is to be regarded a wheel for steering the vehicle
-- `required` - optional, if this wheel is required
+- `required` - optional, if this wheel is required,
+- `relative` - optional, if this wheel should offset it's position along the part's    
+installed position (e.g. on vehicles with varying chassis lengths)
