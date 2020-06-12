@@ -38,7 +38,8 @@ make it an json _object_ instead with key/arrays, e.g. (example from FVP)
       "fvp:ot1": [ -80.5, 2, 0.5 ] 
   }
   ```
-- `Compatible` - optional, same as in [[Part - Default Installation Handler]]
+- `Compatible` - optional, same as in [[Part - Default Installation Handler]],
+- `SlotBased` - optional, same as in [[Part - Default Installation Handler]],
 
 Note: if not specifying a rear or front connector in the installation handler    
 config, it will regard it that this part does not add that, this allows for parts    
