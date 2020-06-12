@@ -40,6 +40,7 @@ You can start over there: [[Setting Up]]
   - [[Part - Inventory Function]]
   - [[Part - Wheel Positions Function]]
   - [[Part - Container Function]]
+  - [[Part - Slot Provider Function]]
 - [[Material]]
 - [[Consumable]] (Food, Beverages)
 - [[Block]]
