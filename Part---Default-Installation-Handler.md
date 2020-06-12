@@ -59,16 +59,24 @@ Here an overview of the available fields:
     - as last the unique id of the vehicle
   - e.g. `"<packid>:<vehicleid>"`
     - just the unique vehicle id as string, with default coordinate of 0, 0, 0
-- `Incompatible` - **optional**, this is an JSON array with the incompable parts per vehicle listed    
-(each a JSON object)
-  - e.g. `{ "vehicle": "<packid>:<vehicleid>", "parts": [ "categories", "here" ] }`
+- `Incompatible` - **optional**, this is an list with the incompable parts per vehicle listed    
+can be defined in the 3 following ways:
+  - e.g. `"Incompatible":[ { "vehicle": "<packid>:<vehicleid>", "parts": [ "categories", "here" ] } ]`
     - `vehicle` - the unique id of the vehicle
     - `parts` - an string array with incompatible part categories
-- `Required` - **optional**, this is an JSON array with the incompable parts per vehicle listed    
-(each a JSON object)
-  - e.g. `{ "vehicle": "<packid>:<vehicleid>", "parts": [ "categories", "here" ] }`
+  - e.g. `"Incompatible":[ "<packid>:<vehicleid>": [ "categories", "here" ] ]`
+    - new shorter way to define incompatible parts
+  - e.g. `"Incompatible":[ "<packid>:<vehicleid>": "incompatible_category_here" ]`
+    - new shorter way to define a single incompatible part
+- `Required` - **optional**, this is an list with the required parts per vehicle listed    
+can be defined in the 3 following ways:
+  - e.g. `"Required": { "vehicle": "<packid>:<vehicleid>", "parts": [ "categories", "here" ] }`
     - `vehicle` - the unique id of the vehicle
     - `parts` - an string array with required part categories
+  - e.g. `"Required":[ "<packid>:<vehicleid>": [ "categories", "here" ] ]`
+    - new shorter way to define required parts
+  - e.g. `"Required":[ "<packid>:<vehicleid>": "incompatible_category_here" ]`
+    - new shorter way to define a single required part
 - `SwivelPoint` - **optional**, the [[SwivelPoint]] this part will be "mounted" on,    
 the offset set earlier will apply to the swivel point instead of vehicle, `default: vehicle`,    
 falls back to vehicle if the swivel point is absent
