@@ -89,7 +89,8 @@ can be defined in the 3 following ways:
     ```
       "Required":[
         { "vehicle": "<packid>:<vehicleid>", "parts": [ "categories", "here" ] }
-      ]```
+      ]
+    ```
     - `vehicle` - the unique id of the vehicle
     - `parts` - an string array with required part categories
   - e.g.
