@@ -75,5 +75,5 @@ falls back to vehicle if the swivel point is absent
 - `SwivelPointRequired` - **optional**, if the specified [[SwivelPoint]] is required for    
 the part to install into this vehicle, if absent the part will not install
 - `SlotBased` - **optional**, if this can be only installed on [[Part - Slot-Provider-Function]] slots,    
-note: not compatible with "SwivelPoint", slot installed part automatically install on the    
+**note:** not compatible with "SwivelPoint", slot installed part automatically install on the    
 slot provider's swivel point (if any)
