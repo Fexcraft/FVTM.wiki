@@ -40,6 +40,8 @@ make it an json _object_ instead with key/arrays, e.g. (example from FVP)
   ```
 - `Compatible` - optional, same as in [[Part - Default Installation Handler]],
 - `SlotBased` - optional, same as in [[Part - Default Installation Handler]],
+- `Relative` - optional, if the connector position should offset along the part    
+installation position (similar to [[WheelSlot]] "relative" option/setting)
 
 Note: if not specifying a rear or front connector in the installation handler    
 config, it will regard it that this part does not add that, this allows for parts    
