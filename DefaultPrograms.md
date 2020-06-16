@@ -32,14 +32,38 @@ Edit: also includes IDs for jtmt and obj models
   - currently a duplicate of REAR_LIGHTS
 - `FOG_LIGHTS`, `fvtm:fog_lights`
   - will make the group glow when the vehicle's FOG lights are `ON`
-- `REVERSE_LIGHTS` - will make the group glow only when the vehicle's throttle is    
-negative (going backwards), does **NOT** depend on vehicle's lights `ON`
-- `TURN_SIGNAL_LEFT` - will make the group flashingly glow on vehicle's left signal
-- `TURN_SIGNAL_RIGHT` - will make the group flashingly glow on vehicle's right signal
-- `INDICATOR_LIGHT_LEFT` - duplicate of TURN_SIGNAL_LEFT
-- `INDICATOR_LIGHT_RIGHT` - duplicate of TURN_SIGNAL_RIGHT
-- `WINDOW` - gives a prototype "window"/transparency effect, modify the partmodel's    
-"windowcolor" ([[RGB]]) variable to change the color of the effect
+- `REVERSE_LIGHTS`, `fvtm:reverse_lights`
+  - will make the group glow only when the vehicle's throttle is    
+    negative (going backwards), does **NOT** depend on vehicle's lights `ON`
+- `TURN_SIGNAL_LEFT`, `fvtm:turn_signal_left`
+  - will make the group flashingly glow on vehicle's left signal
+- `TURN_SIGNAL_RIGHT`, `fvtm:turn_signal_right`
+  - will make the group flashingly glow on vehicle's right signal
+- `INDICATOR_LIGHT_LEFT`
+  - duplicate of TURN_SIGNAL_LEFT
+- `INDICATOR_LIGHT_RIGHT`
+  - duplicate of TURN_SIGNAL_RIGHT
+- `WARNING_LIGHTS`, `fvtm:warning_lights`
+  - will make the group flashingly glow on the vehicle's warning signal
+- `BACK_LIGHTS_SIGNAL_LEFT`, `TAIL_LIGHTS_SIGNAL_LEFT`, `fvtm:back_lights_signal_left`
+  - combination of `BACK_LIGHTS` and `TURN_SIGNAL_LEFT`
+  - like seen in american type cars
+- `BACK_LIGHTS_SIGNAL_RIGHT`, `TAIL_LIGHTS_SIGNAL_RIGHT`, `fvtm:back_lights_signal_right`
+  - combination of `BACK_LIGHTS` and `TURN_SIGNAL_RIGHT`
+  - like seen in american type cars
+- `LIGHTS_FRONT_FORWARD`, `fvtm:lights_front_forward`
+  - train lights on front side when going forward
+- `LIGHTS_FRONT_BACKWARD`, `fvtm:lights_front_backward`,
+  - train lights on front side when going backward
+- `LIGHTS_REAR_FORWARD`, `fvtm:lights_rear_forward`
+  - train lights on rear side when going forward
+- `LIGHTS_REAR_BACKWARD`, `fvtm:lights_rear_backward`,
+  - train lights on rear side when going backward
+- `TRANSPARENT`, `fvtm:transparent`
+  - will make the group "transparent"
+- `WINDOW`
+  - gives a prototype "window"/transparency effect, modify the partmodel's    
+    "windowcolor" ([[RGB]]) variable to change the color of the effect
 - `WHEEL_AUTO_ALL` - full wheel animation, will make the group rotate based on    
 the vehicle's wheel values, also will render steering (if steering slot)
 - `WHEEL_AUTO_STEERING` - steering animation for wheels, similar to the before
