@@ -48,7 +48,7 @@ Some good or semi-good examples are in [[DefaultPrograms]]! (you can take a look
 # Adding into the Model
 Here some information for each model kind:
 - `java` FVTM/Java Models that use TurboLists
-  ```
+  ```java
   groups.get("group_id").addProgram(PROGRAM_INSTANCE);
   groups.get("other_id").addProgram(new SomeProgram("argument", 2, false));
   group_instance.addProgram(PROGRAM_INSTANCE);
@@ -56,3 +56,26 @@ Here some information for each model kind:
   somegroup.addPrograms(PROGRAM_INSTANCE, ANOTHER_INSTANCE, new YetOther(true));
   ```
   Check also the examples in [[DefaultPrograms]]!
+- `jtmt` Fexcraft TMT JSON format parsed into FVTM TurboList Models
+  ```
+  //inside the group object create a new array called "fvtm:programs"
+  "groups":{      
+    "group_id": {
+      "name": "group_name",
+      "fvtm:programs":[
+	"fvtm:rgb_primary", //primary rgb default program
+        [ "mypack:customprogram", 23, "test", true] // extended program init
+        "fvtm:wheel_auto",
+        {
+          "id": "mypack:another_custom_program",
+          "run_backwards": true,
+          "speed": 2.5
+          "__comment": "obj type extended program init"
+        }
+      ],
+      "polygons": [
+        {}
+      ]
+    }
+  }
+  ```
