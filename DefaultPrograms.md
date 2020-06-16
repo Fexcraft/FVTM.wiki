@@ -62,8 +62,9 @@ Edit: also includes IDs for jtmt and obj models
 - `TRANSPARENT`, `fvtm:transparent`
   - will make the group "transparent"
 - `WINDOW`
-  - gives a prototype "window"/transparency effect, modify the partmodel's    
-    "windowcolor" ([[RGB]]) variable to change the color of the effect
+  - gives a prototype "window"/transparency effect,    
+  - custom color instance can be created via `new DefaultPrograms.Window(HEX_INT)`
+  - for json/obj add the color in INTEGER form as argument
 - `WHEEL_AUTO_ALL` - full wheel animation, will make the group rotate based on    
 the vehicle's wheel values, also will render steering (if steering slot)
 - `WHEEL_AUTO_STEERING` - steering animation for wheels, similar to the before
