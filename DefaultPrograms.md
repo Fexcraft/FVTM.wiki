@@ -14,7 +14,8 @@ anothergroup.addProgram("fvtm:rgb_primary");
 ```
 - - - - -
 Here a list with their function & eventual usage:
-- `RGB_PRIMARY` - paints the group into the vehicle/container's primary colour
+Edit: also includes IDs for jtmt and obj models
+- `RGB_PRIMARY / fvtm:rgb_primary` - paints the group into the vehicle/container's primary colour
 - `RGB_SECONDARY` - paints the group into the vehicle/container's secondary colour
 - `ALWAYS_GLOW` - will give a constant "glow" effect to the group
 - `LIGHTS` - will make the group "glow" when the vehicle's lights are `ON`
