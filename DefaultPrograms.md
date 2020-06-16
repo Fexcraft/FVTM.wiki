@@ -61,12 +61,13 @@ Edit: also includes IDs for jtmt and obj models
   - train lights on rear side when going backward
 - `TRANSPARENT`, `fvtm:transparent`
   - will make the group "transparent"
-- `WINDOW`
+- `WINDOW`, `fvtm:window`
   - gives a prototype "window"/transparency effect,    
   - custom color instance can be created via `new DefaultPrograms.Window(HEX_INT)`
   - for json/obj add the color in INTEGER form as argument
-- `WHEEL_AUTO_ALL` - full wheel animation, will make the group rotate based on    
-the vehicle's wheel values, also will render steering (if steering slot)
+- `WHEEL_AUTO_ALL`, `fvtm:wheel_auto_all`
+  - full wheel animation, will make the group rotate based on    
+    the vehicle's wheel values, also will render steering (if it's a steering slot)
 - `WHEEL_AUTO_STEERING` - steering animation for wheels, similar to the before
 - `STEERING_WHEEL_X`, `STEERING_WHEEL_Y`, `STEERING_WHEEL_Z` - steering-wheel    
 animation, select whichever matches the AXIS your steering wheel has to rotate on
