@@ -44,3 +44,15 @@ which have no vehicledata (usually vehicledata stores RGB for vehicles)
 in case of part models, otherwise it is null
 
 Some good or semi-good examples are in [[DefaultPrograms]]! (you can take a look at the [class](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/fvtm/model/DefaultPrograms.java) also)
+
+# Adding into the Model
+Here some information for each model kind:
+- `java` FVTM/Java Models that use TurboLists
+  ```
+  groups.get("group_id").addProgram(PROGRAM_INSTANCE);
+  groups.get("other_id").addProgram(new SomeProgram("argument", 2, false));
+  group_instance.addProgram(PROGRAM_INSTANCE);
+  //or multiple at once!
+  somegroup.addPrograms(PROGRAM_INSTANCE, ANOTHER_INSTANCE, new YetOther(true));
+  ```
+  Check also the examples in [[DefaultPrograms]]!
