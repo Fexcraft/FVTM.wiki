@@ -89,5 +89,5 @@ but please follow the pattern `<packid>:models/<custom>`!_
 - `ResourceLocation` - if you're using an OBJ, JSON or JTMT model use a    
 a resourcelocation/path the same way you'd use in a vanilla model,    
 make sure the adress has `.jtmt` at end if using JTMT(!)    
-and that is has `.obj` at end if using Wavefront OBJ!
+and that is has `.obj` at end if using Wavefront OBJ!    
 example: `fvp:models/part/ot1st.jtmt`
