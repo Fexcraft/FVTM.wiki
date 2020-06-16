@@ -82,7 +82,7 @@ Here some information for each model kind:
 - `obj` WaveFront OBJ models parsed into FVTM TurboList Models
   Place this somewhere on the top, prefferably after the initial comment (credits)    
   but before the Object declaration - the line starting with `o` and name (if present).
-  Example based on a file exported from FMT Standalone
+  Example based on a file exported from FMT Standalone (+ edits)
   ```
   # FMT-Marker OBJ-2
   #
@@ -90,12 +90,18 @@ Here some information for each model kind:
   # FMT (Fex's Modelling Toolbox) v.2.5.2 &copy; 2020 - Fexcraft.net
   # All rights reserved. For this Model's License contact the Author/Creator.
   #
-  # Creator: Ferdinand
-  # Creator: FEX___96
+  # Creator: Ferdinand (FEX___96)
 
   # Program: chassis_primary fvtm:glow
+  # Program: other_group mypack:customprogram "test" 23 false //string array
+  # Program: another_group [ "mypack:anotherprogram", "test", 23, false ] //json array
   # ProgramsEnd
 
   # Model Name
   o T3 Series
   ```
+  Definitions are similar as in JTMT, you can just define the program by id    
+  or add a json array or json object as arguments, or in the case of OBJ models    
+  a simple "string array" where each value is separated by a ` ` space.
+  Please note the `# ProgramsEnd` line, it tells the parser to stop searching    
+  for more entries, this is useful considering OBJ files can get pretty large.
