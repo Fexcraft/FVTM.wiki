@@ -70,10 +70,17 @@ Edit: also includes IDs for jtmt and obj models
     the vehicle's wheel values, also will render steering (if it's a steering slot)
 - `WHEEL_AUTO_STEERING`, `fvtm:wheel_auto_steering`
   - **only** steering animation for wheels, similar to the before
+- `BOGIE_AXLE_WHEEL`, `fvtm:bogie_axle_wheel`
+  - for train bogie axles, incomplete,
+- `BOGIE_AUTO`, `fvtm:bogie_auto`
+ - for train bogies, incomplete
 - `STEERING_WHEEL_X`, `STEERING_WHEEL_Y`, `STEERING_WHEEL_Z`
   - steering-wheel animation, select whichever matches the AXIS your steering wheel has to rotate on
-- `SteeringWheel` - superclass of the before, you can create a custom instance    
-`new SteeringWheel(2, 1f)` - first parameter is axis (x-0, y-1, z-2) second is "ratio"
+- `SteeringWheel`
+  - superclass of the before, you can create a custom instance    
+    `new SteeringWheel(2, 1f)` - first parameter is axis (x-0, y-1, z-2) second is "ratio"
+- `STEERING_WHEEL_CX`, `STEERING_WHEEL_CY`, `STEERING_WHEEL_CZ`
+  - version of the above for non-centered polygons, but centered model
 - `AttributeRotator` - universal class for specific animation uses based on an Attribute    
   examples from FVP (C10):    
   ```java
