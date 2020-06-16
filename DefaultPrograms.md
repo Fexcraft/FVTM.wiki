@@ -68,9 +68,10 @@ Edit: also includes IDs for jtmt and obj models
 - `WHEEL_AUTO_ALL`, `fvtm:wheel_auto_all`
   - full wheel animation, will make the group rotate based on    
     the vehicle's wheel values, also will render steering (if it's a steering slot)
-- `WHEEL_AUTO_STEERING` - steering animation for wheels, similar to the before
-- `STEERING_WHEEL_X`, `STEERING_WHEEL_Y`, `STEERING_WHEEL_Z` - steering-wheel    
-animation, select whichever matches the AXIS your steering wheel has to rotate on
+- `WHEEL_AUTO_STEERING`, `fvtm:wheel_auto_steering`
+  - **only** steering animation for wheels, similar to the before
+- `STEERING_WHEEL_X`, `STEERING_WHEEL_Y`, `STEERING_WHEEL_Z`
+  - steering-wheel animation, select whichever matches the AXIS your steering wheel has to rotate on
 - `SteeringWheel` - superclass of the before, you can create a custom instance    
 `new SteeringWheel(2, 1f)` - first parameter is axis (x-0, y-1, z-2) second is "ratio"
 - `AttributeRotator` - universal class for specific animation uses based on an Attribute    
