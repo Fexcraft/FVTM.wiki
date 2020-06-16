@@ -15,15 +15,23 @@ anothergroup.addProgram("fvtm:rgb_primary");
 - - - - -
 Here a list with their function & eventual usage:    
 Edit: also includes IDs for jtmt and obj models
-- `RGB_PRIMARY / fvtm:rgb_primary` - paints the group into the vehicle/container's primary colour
-- `RGB_SECONDARY / fvtm:rgb_secondary` - paints the group into the vehicle/container's secondary colour
-- `ALWAYS_GLOW / fvtm:glow` - will give a constant "glow" effect to the group
-- `LIGHTS / fvtm:lights` - will make the group "glow" when the vehicle's lights are `ON`
-- `FRONT_LIGHTS / fvtm:front_lights` - will make the group glow when the vehicle's lights are `ON`
-- `BACK_LIGHTS`, `REAR_LIGHTS` - will make the group glow either when the vehicle's    
-lights are `ON` or the vehicle's throttle is negative (going backwards)
-- `BREAK_LIGHTS` - currently a duplicate of REAR_LIGHTS
-- `FOG_LIGHTS`- will make the group glow when the vehicle's FOG lights are `ON`
+- `RGB_PRIMARY`, `fvtm:rgb_primary`
+  - paints the group into the vehicle/container's primary colour
+- `RGB_SECONDARY`, `fvtm:rgb_secondary`
+  - paints the group into the vehicle/container's secondary colour
+- `ALWAYS_GLOW`, `fvtm:glow`
+  - will give a constant "glow" effect to the group
+- `LIGHTS`, `fvtm:lights`
+  - will make the group "glow" when the vehicle's lights are `ON`
+- `FRONT_LIGHTS`, `fvtm:front_lights`
+  - will make the group glow when the vehicle's lights are `ON`
+- `BACK_LIGHTS`, `REAR_LIGHTS`, `fvtm:back_lights`
+  - will make the group glow either when the vehicle's lights are `ON`    
+    or the vehicle's throttle is negative (going backwards)
+- `BREAK_LIGHTS`
+  - currently a duplicate of REAR_LIGHTS
+- `FOG_LIGHTS`, `fvtm:fog_lights`
+  - will make the group glow when the vehicle's FOG lights are `ON`
 - `REVERSE_LIGHTS` - will make the group glow only when the vehicle's throttle is    
 negative (going backwards), does **NOT** depend on vehicle's lights `ON`
 - `TURN_SIGNAL_LEFT` - will make the group flashingly glow on vehicle's left signal
