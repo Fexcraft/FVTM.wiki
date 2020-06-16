@@ -81,10 +81,10 @@ Here some information for each model kind:
   }
   ```    
 
-- `obj` WaveFront OBJ models parsed into FVTM TurboList Models
+- `obj` WaveFront OBJ models parsed into FVTM TurboList Models    
   Place this somewhere on the top, prefferably after the initial comment (credits)    
-  but before the Object declaration - the line starting with `o` and name (if present).
-  Example based on a file exported from FMT Standalone (+ edits)
+  but before the Object declaration - the line starting with `o` and name (if present).    
+  Example based on a file exported from FMT Standalone (+ edits)    
   ```
   # FMT-Marker OBJ-2
   #
