@@ -61,23 +61,23 @@ Here some information for each model kind:
   ```
   //inside the group object create a new array called "fvtm:programs"
   "groups":{      
-    "group_id": {
-      "name": "group_name",
-      "fvtm:programs":[
-	"fvtm:rgb_primary", //primary rgb default program
-        [ "mypack:customprogram", 23, "test", true] // extended program init
-        "fvtm:wheel_auto",
-        {
-          "id": "mypack:another_custom_program",
-          "run_backwards": true,
-          "speed": 2.5
-          "__comment": "obj type extended program init"
-        }
-      ],
-      "polygons": [
-        {}
-      ]
-    }
+      "group_id": {
+          "name": "group_name",
+          "fvtm:programs":[
+              "fvtm:rgb_primary", //primary rgb default program
+              [ "mypack:customprogram", 23, "test", true] // extended program init
+              "fvtm:wheel_auto",
+              {
+                  "id": "mypack:another_custom_program",
+                  "run_backwards": true,
+                  "speed": 2.5
+                  "__comment": "obj type extended program init"
+              }
+          ],
+          "polygons": [
+              {}
+          ]
+      }
   }
   ```    
 
