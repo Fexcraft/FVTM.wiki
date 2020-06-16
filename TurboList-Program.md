@@ -55,7 +55,7 @@ Here some information for each model kind:
   //or multiple at once!
   somegroup.addPrograms(PROGRAM_INSTANCE, ANOTHER_INSTANCE, new YetOther(true));
   ```
-  Check also the examples in [[DefaultPrograms]]!
+  Check also the examples in [[DefaultPrograms]]!    
 - `jtmt` Fexcraft TMT JSON format parsed into FVTM TurboList Models
   ```
   //inside the group object create a new array called "fvtm:programs"
@@ -78,7 +78,7 @@ Here some information for each model kind:
       ]
     }
   }
-  ```
+  ```    
 - `obj` WaveFront OBJ models parsed into FVTM TurboList Models
   Place this somewhere on the top, prefferably after the initial comment (credits)    
   but before the Object declaration - the line starting with `o` and name (if present).
@@ -104,4 +104,4 @@ Here some information for each model kind:
   or add a json array or json object as arguments, or in the case of OBJ models    
   a simple "string array" where each value is separated by a ` ` space.
   Please note the `# ProgramsEnd` line, it tells the parser to stop searching    
-  for more entries, this is useful considering OBJ files can get pretty large.
+  for more entries, this is useful considering OBJ files can get pretty large.   
