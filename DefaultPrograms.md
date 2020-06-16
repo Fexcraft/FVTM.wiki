@@ -13,13 +13,13 @@ othergroup.addPrograms(DefaultPrograms.RGB_SECONDARY, DefaultPrograms.FRONT_LIGH
 anothergroup.addProgram("fvtm:rgb_primary");
 ```
 - - - - -
-Here a list with their function & eventual usage:
+Here a list with their function & eventual usage:    
 Edit: also includes IDs for jtmt and obj models
 - `RGB_PRIMARY / fvtm:rgb_primary` - paints the group into the vehicle/container's primary colour
-- `RGB_SECONDARY` - paints the group into the vehicle/container's secondary colour
-- `ALWAYS_GLOW` - will give a constant "glow" effect to the group
-- `LIGHTS` - will make the group "glow" when the vehicle's lights are `ON`
-- `FRONT_LIGHTS` - will make the group glow when the vehicle's lights are `ON`
+- `RGB_SECONDARY / fvtm:rgb_secondary` - paints the group into the vehicle/container's secondary colour
+- `ALWAYS_GLOW / fvtm:glow` - will give a constant "glow" effect to the group
+- `LIGHTS / fvtm:lights` - will make the group "glow" when the vehicle's lights are `ON`
+- `FRONT_LIGHTS / fvtm:front_lights` - will make the group glow when the vehicle's lights are `ON`
 - `BACK_LIGHTS`, `REAR_LIGHTS` - will make the group glow either when the vehicle's    
 lights are `ON` or the vehicle's throttle is negative (going backwards)
 - `BREAK_LIGHTS` - currently a duplicate of REAR_LIGHTS
