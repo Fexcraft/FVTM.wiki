@@ -25,12 +25,12 @@ imported into FMT and exported to FVTM format
     - models can be also manually converted from flans/smp format into fvtm if    
 desired so, details on how to - on request (e.g. discord)
   - ***this format requires a model to be compiled***, since it's java
-- `JTMT v.2` - a format closely related to the FVTM one, and can be parsed to exactly that.
+- `JTMT v.2` - a custom json format that can be parsed into the FVTM one
   - can be modelled and exported from  [FMT-Standalone](https://github.com/Fexcraft/FMT-Standalone)
   - models can be made in **SMP Modelling Toolbox 2** too, afterwards quickly    
 imported into FMT and exported to JTMT format
-  - ***this format does NOT require a model to be compiled***, it is JSON
-- `Wavefront OBJ` - theoretically supported, mostly untested
+  - ***this format does NOT require a model to be compiled***, it is a JSON
+- `Wavefront OBJ` - supported, extended support since 3.4.42
   - can be created in various applications
   - models are in a text format, does not need compiling
 - `Vanilla MC JSONs` - support is considered, not added yet
