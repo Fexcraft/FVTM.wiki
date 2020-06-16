@@ -6,15 +6,15 @@ JSON based: no
 JSON config: no
 ```
 
-As you may know from the [[Model]] Page, in FVTM we got _TurboLists_.    
+As you may know from the [[Model]] Page, in FVTM we have _TurboLists_.    
 (TurboLists are a labeled compound holding an undefined amount of polygons)    
-Into those "TurboLists" you can include simple classes with code    
-which then gets executed when a Turbolist is rendered.    
-This way you can do "animations" and other nice things.
+Into those "TurboLists" you can include simple classes with methods/code    
+which get executed when a Turbolist is rendered.    
+This way you can do "animations" and similar nice things.
 
 FVTM offers some pre-defined "Programs", take a look at [[DefaultPrograms]]!
 
-The Class:
+The Class: (simplified)
 ```java
 public static interface Program {
 		
