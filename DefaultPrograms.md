@@ -86,7 +86,7 @@ Edit: also includes IDs for jtmt and obj models
   - superclass of the before, you can create a custom instance    
     `new SteeringWheelCentered(2, 1f)` - first parameter is axis (x-0, y-1, z-2) second is "ratio"
   - for json/obj add the axis and ratio parameters in the same order as an array
-- `AttributeRotator`
+- `AttributeRotator`, `fvtm:attribute_rotator`
   - universal class for specific animation uses based on an Attribute.    
     Examples from FVP (C10):    
     ```java
