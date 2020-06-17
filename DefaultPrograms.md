@@ -86,22 +86,24 @@ Edit: also includes IDs for jtmt and obj models
   - superclass of the before, you can create a custom instance    
     `new SteeringWheelCentered(2, 1f)` - first parameter is axis (x-0, y-1, z-2) second is "ratio"
   - for json/obj add the axis and ratio parameters in the same order as an array
-- `AttributeRotator` - universal class for specific animation uses based on an Attribute.    
-  Examples from FVP (C10):    
-  ```java
-  hood.addProgram(new DefaultPrograms.AttributeRotator("c10_hood", true, -72, 0, -1, 2, 0f));
-  door_front_left.addPrograms(new DefaultPrograms.AttributeRotator("c10_doors_fl", true, 0, 60, 0.5f, 1, 0f), DefaultPrograms.RGB_PRIMARY);
-  door_rear_right.addPrograms(new DefaultPrograms.AttributeRotator("c10_doors_br", true, -60, 0, -0.5f, 1, 0f), DefaultPrograms.RGB_PRIMARY);
-  trunk_primary.addPrograms(new DefaultPrograms.AttributeRotator("c10_trunk", true, 0, 72, 1, 2, 0f), DefaultPrograms.RGB_PRIMARY);
-  ```
-  parameters:
-    - `String attribute` - the ID of the attribute to track
-    - `boolean boolstatebased` - if the Attribute is a BOOLEAN or direct (integer/float)
-    - `float min` - min angle (degree) of the rotation
-    - `float max` - max angle (degree) of the rotation
-    - `float step` - step per render frame (shall get improved someday)
-    - `int axis` - axis to be rotated (x-0, y-1, z-2)
-    - `Float defrot` - default rotation degree (e.g. 0f)
-    - `boolean notadditive` - _optional, extended constructor, default: `true`_    
-set to `false` if you want the program not to `override` the default rotation    
-of the polygon, it will get reset to `defrot` (see above) then.
+- `AttributeRotator`
+  - universal class for specific animation uses based on an Attribute.    
+    Examples from FVP (C10):    
+    ```java
+    hood.addProgram(new DefaultPrograms.AttributeRotator("c10_hood", true, -72, 0, -1, 2, 0f));
+    door_front_left.addPrograms(new DefaultPrograms.AttributeRotator("c10_doors_fl", true, 0, 60, 0.5f, 1, 0f), DefaultPrograms.RGB_PRIMARY);
+    door_rear_right.addPrograms(new DefaultPrograms.AttributeRotator("c10_doors_br", true, -60, 0, -0.5f, 1, 0f), DefaultPrograms.RGB_PRIMARY);
+    trunk_primary.addPrograms(new DefaultPrograms.AttributeRotator("c10_trunk", true, 0, 72, 1, 2, 0f), DefaultPrograms.RGB_PRIMARY);
+    ```
+    parameters:
+      - `String attribute` - the ID of the attribute to track
+      - `boolean boolstatebased` - if the Attribute is a BOOLEAN or direct (integer/float)
+      - `float min` - min angle (degree) of the rotation
+      - `float max` - max angle (degree) of the rotation
+      - `float step` - step per render frame (shall get improved someday)
+      - `int axis` - axis to be rotated (x-0, y-1, z-2)
+      - `Float defrot` - default rotation degree (e.g. 0f)
+      - `boolean notadditive` - _optional, extended constructor, default: `true`_    
+  set to `false` if you want the program not to `override` the default rotation    
+  of the polygon, it will get reset to `defrot` (see above) then.
+  - for json/obj add the parameters/arguments as an array
