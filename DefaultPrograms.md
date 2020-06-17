@@ -76,13 +76,18 @@ Edit: also includes IDs for jtmt and obj models
  - for train bogies, incomplete
 - `STEERING_WHEEL_X`, `STEERING_WHEEL_Y`, `STEERING_WHEEL_Z`
   - steering-wheel animation, select whichever matches the AXIS your steering wheel has to rotate on
-- `SteeringWheel`
+- `SteeringWheel`, `fvtm:steering_base`
   - superclass of the before, you can create a custom instance    
     `new SteeringWheel(2, 1f)` - first parameter is axis (x-0, y-1, z-2) second is "ratio"
+  - for json/obj add the axis and ratio parameters in the same order as an array
 - `STEERING_WHEEL_CX`, `STEERING_WHEEL_CY`, `STEERING_WHEEL_CZ`
-  - version of the above for non-centered polygons, but centered model
-- `AttributeRotator` - universal class for specific animation uses based on an Attribute    
-  examples from FVP (C10):    
+  - version of the above for non-centered polygons, but centered model (0, 0, 0)
+- `SteeringWheelCentered`, `fvtm:steering_base_centered`
+  - superclass of the before, you can create a custom instance    
+    `new SteeringWheelCentered(2, 1f)` - first parameter is axis (x-0, y-1, z-2) second is "ratio"
+  - for json/obj add the axis and ratio parameters in the same order as an array
+- `AttributeRotator` - universal class for specific animation uses based on an Attribute.    
+  Examples from FVP (C10):    
   ```java
   hood.addProgram(new DefaultPrograms.AttributeRotator("c10_hood", true, -72, 0, -1, 2, 0f));
   door_front_left.addPrograms(new DefaultPrograms.AttributeRotator("c10_doors_fl", true, 0, 60, 0.5f, 1, 0f), DefaultPrograms.RGB_PRIMARY);
