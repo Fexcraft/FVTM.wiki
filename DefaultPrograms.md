@@ -106,4 +106,4 @@ Edit: also includes IDs for jtmt and obj models
       - `boolean notadditive` - _optional, extended constructor, default: `true`_    
   set to `false` if you want the program not to `override` the default rotation    
   of the polygon, it will get reset to `defrot` (see above) then.
-  - for json/obj add the parameters/arguments as an array
+  - for json/obj add the parameters/arguments in the same order as an array
