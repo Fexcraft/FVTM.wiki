@@ -43,5 +43,5 @@ as "sitting" or "standing" on this seat, `false` by default
   - `rot_point` - optional, id of the [[SwivelPoint]] to assign this seat to, default:vehicle
   - `no_first_person` - optional, disable "first person view" while in a vehicle
   - `no_third_person` - optional, disable "third person view" while in a vehicle
-  - `relative` - optional, if this seat should offset it's position along the part's
+  - `relative` - optional, if this seat should offset it's position along the part's    
     installed position (e.g. on vehicles with varying chassis composition)
