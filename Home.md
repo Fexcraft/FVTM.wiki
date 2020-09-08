@@ -31,6 +31,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 2. [[Setting Up - Step 2]]
 #### Video Guides:    
 1. [FVTM PDK Setup](https://youtu.be/VFuscY-sU6Q) (covers text guide 1 and 2)
+2. [Converting SMP Models to FMT & regrouping+markers](https://youtu.be/dHksChaRSyo)
 - - - - 
 ### Afterwards:
 - [[Vehicle]]
