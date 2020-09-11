@@ -45,3 +45,9 @@ as "sitting" or "standing" on this seat, `false` by default
   - `no_third_person` - optional, disable "third person view" while in a vehicle
   - `relative` - optional, if this seat should offset it's position along the part's    
     installed position (e.g. on vehicles with varying chassis composition)
+  - `filter` - optional, json array, list of **ALLOWED** entities to be passengers of this seat    
+    when missing it accepts any entity, except if the seat is driver, then only players;    
+    there are currently also 3 groups as shortcuts: "players", "animals", "hostile";    
+    use a `!` before the group or entity name to **DISALLOW** it from this seat;    
+    example: `"filter": ["players", "animals", "minecraft:spider", "!minecraft:pig"]`    
+    this example will allow into the seat players, animals, spiders (mob) - and disallow pigs    
