@@ -47,6 +47,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
   - [[Part - Wheel Positions Function]]
   - [[Part - Container Function]]
   - [[Part - Slot Provider Function]]
+  - [[Part - Color Function]]
 - [[Material]]
 - [[Consumable]] (Food, Beverages)
 - [[Block]]
