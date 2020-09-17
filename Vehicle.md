@@ -67,6 +67,18 @@ into them once the vehicle is created, example:
   ```
   Note: this will _attempt to install_ the part, so if the part wouldn't install in normal    
   circumstances (e.g. not marked as compatible with the vehicle) it will not install here either.
+- `LiftingPoints` - object, added in FVTM 3.5.45, replacement for the "constructor" attributes    
+  here you define the points on which the constructor center lift will 'lift' the vehicle up ingame,    
+  (please not this is only neccessary for LAND vehicles, rail and other vehicles work otherwise),    
+  example contents:    
+  - `"left_front": [ 32, 2.5, 24, "left_rear" ],`    
+  - `"right_rear0": [ -202, -18, -24, "right_rear1", 2 ],`    
+
+  The json entry's key will become the ID of the lifting point, the value is expected to be an array;    
+  - first 3 values are the position (model space / fmt marker), required    
+  - 4th value is the counter piece id, optional    
+  - 5th value is the offset, useful when using multiple lifting points on the same side    
+    and a lifinting point is "deeper" into the vehicle than the outmost one, optional    
 - - -
 This datatype creates _`an own`_ Item, as such you will need to create a ItemModel JSON and supply a texture,    
 this is a vanilla/forge process, as such customisation and other is not matter of FVTM.    
