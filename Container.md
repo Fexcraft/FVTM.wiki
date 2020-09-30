@@ -5,7 +5,7 @@ File Ending: .container
 Has Own Item: yes
 Has TMT Model: yes
 
-Config location: ./assets/<packid>/config/materials/<here>.material
+Config location: ./assets/<packid>/config/containers/<here>.container
 Model location: net.fexcraft.mod.addon.<packid>.models.container.<here> OR CUSTOM
 ```
 
