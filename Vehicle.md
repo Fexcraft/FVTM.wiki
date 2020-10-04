@@ -37,6 +37,8 @@ Here the overview of the Fields in a vehicle json config file:
 - `VehicleType` - e.g. LAND, WATER, AIR, RAIL, default is LAND, see [VehicleType.class](https://github.com/Fexcraft/FVTM/blob/1.12.2/src/main/java/net/fexcraft/mod/fvtm/data/vehicle/VehicleType.java)
 - `Texture` - optional, one [[NamedResourceLocation]] - the vehicle's texture
 - `Textures` - optional array of [[NamedResourceLocation]]s - the vehicle's textures
+- `Category`, `Categories` - optional, either a string with entries separated via comma    
+  or an json array with each entry string, currently used for [[Attribute]]s as target filter.
 - `PrimaryColor` - optional, deprecated (use `Colors` instead), default primary [[RGB]] color
 - `SecondaryColor` - optional, deprecated (use `Colors` instead), default secondary [[RGB]] color
 - `Colors` - optional, json object with defined custom [[RGB]] color channels, this allows for as many    
