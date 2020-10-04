@@ -15,11 +15,6 @@ and in effect change the vehicle's behaviour or appearance.
 Modifiers are created in a similar way as Attributes.    
 _Currently there are only 2 Modifier types, string and float._
 
-**NOTE:** At the moment it is possible to let parts have attributes    
-and modifiers too, but it is considered to be removed, so do not    
-get used to them, or convince me they are useful for parts.
-
-
 Example config (taken from FVP / C10):
 ```json
 {
@@ -60,8 +55,4 @@ of the attribute's value as the attribute's value
   - `OTHER` - _unused_
 - `update` - the update pass this modifier will be applied on, available are:    
 `INITIAL` - on install/reset, `ENTITY` - on entity update (tick), `MANUAL` - manual
-- `target` - the target of your modifier, you can fine tune the desired target as follows:
-  - `self:<attributeid>` - the modifier is targetted to an attribute in the part itself
-  - `part-<category>:<attributeid>` - the modfier is targetted to an attribute in a    
-part under a specific category
-  - `vehicle:<attributeid>` - the modifier is targetted to an attribute in the vehicle
+- `target` - the target attribute of your modifier
