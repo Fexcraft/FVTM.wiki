@@ -24,10 +24,6 @@ Attributes are defined in a config in JSON Object, usually you
 place those into an JSON array called "Attributes" in either    
 your Vehicle or Part Config file.
 
-**NOTE:** Currently it is possible to let parts have attributes    
-too, but it is considered to be removed, so do not get used to    
-it, or convince me they are useful for parts.
-
 Example config (taken from FVP):
 ```json
 {
@@ -56,15 +52,14 @@ Here an overview of the fields:
     - `float_array`
     - `object`
 - `target` - optional, the target of your attribute, in a vehicle config you can    
-skip this, in a part config you can fine tune the desired target as follows:
+skip this, in a part config you can fine tune the desired target(s) as listed bellow    
+note: you can define multiple targets by using commas, use an `!` before the target    
+to prevent addition into a specific target instead
   - `vehicle` - the attribute is targetted to the vehicle, **default**    
-it will apply to whichever vehicle you install this part
-  - `vehicle-<packid>:<vehicleid>` - the attribute is targetted to a specific    
-vehicle, it will not apply to another vehicle
-  - `self` - the attribute is targetted to the part itself, will apply    
-as soon as it is installed into a vehicle
-  - `part:category` - the attribute is targetted to a part under a specific   
-category, it will not install elsewhere
+    it will apply to whichever vehicle you install this part
+  - `<packid>:<vehicleid>` - the attribute is targetted to a specific vehicle    
+  - `<category>` - the attribute is targetted to a vehicle having this category
+  - `pack-<packid>` - the attribute is targetted to any vehicle from that pack
 - `value` - the default/initial value for the attribute, has to be of the correct type
 - `min` - the minimal value of the attribute (ignored for strings/booleans)
 - `max` - the maximal value of the attribute (ignored for strings/booleans)
