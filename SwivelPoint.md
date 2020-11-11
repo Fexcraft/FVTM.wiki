@@ -23,7 +23,7 @@ call it "vehicle", that one is reserved for the vehicle itself!
 - `pitch` - optional, initial "pitch" of the point*
 - `roll` - optional, initial "roll" of the point*,
 - `movers` - optional, json object OR json array with a list of "movers", example:
-  ```
+  ```js
   "movers":{
     "custom_attribute_id":"axis",  //simple automatic mover aligning the specific axis to the attribute value
     "control_lever_20":"x",
@@ -36,6 +36,15 @@ call it "vehicle", that one is reserved for the vehicle itself!
       "attribute": "custom_attr_19",
       "var": "y",
       "speed": 0.25 // alignment speed, only avaible when using this config type
+    },
+    {
+      "attribute": "custom_attr_20",
+      "var": "yaw",
+      "speed": 0.1, // alignment speed, only avaible when using this config type
+      "bool_based": true, //when using a tri-state or boolean attribute
+      "min": -120,
+      "max": 150,
+      "loop": false //if the mover should go to max when reaching min, or the other way around
     },
     {
       "class": "net.somepack.movers.MyCustomMover.class",
