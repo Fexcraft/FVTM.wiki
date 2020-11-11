@@ -44,6 +44,7 @@ call it "vehicle", that one is reserved for the vehicle itself!
       "bool_based": true, //when using a tri-state or boolean attribute
       "min": -120,
       "max": 150,
+      "def": 20, //default state when the mover is first activated
       "loop": false //if the mover should go to max when reaching min, or the other way around
     },
     {
