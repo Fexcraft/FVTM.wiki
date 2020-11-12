@@ -33,15 +33,17 @@ used for rendering a wheel correctly (left/right sided)
 - `connector` - optional (default `0`), "connector" size to only allow compatble wheels    
 see [[Part - Wheel Installation handler]] to see the relation
 - `radius` - quick way to add a radius value for this wheelslot, if you e.g. set it    
-to 8, it will internally parse it to `min 7` and `max 9`, if you want exact     
-limiting values, use `min_radius` or `max_radius` settings
+to 8, it will internally parse it to `min tire 7`, `max 9` and `min wheel 4`, if you want exact     
+limiting values, use `min_radius` or `max_radius` settingsz
 - `width` - quick way to add a width value for this wheelslot, if you e.g. set it    
-to 3, it will internally parse it to `min 2` and `max 4`, if you want exact     
+to 3, it will internally parse it to `min tire 2`, `max 4` and `min wheel 2`, if you want exact     
 limiting values, use `min_width` or `max_width` settings
 - `min_radius` - optional, sets the minimal radius allowed for wheel installation
 - `max_radius` - optional, sets the maximal radius allowed for wheel installation
+- `min_tire_radius` - optional, sets the minimal tire radius allowed for installation
 - `min_width` - optional, sets the minimal width allowed for wheel installation
 - `max_width` - optional, sets the maxial width allowed for wheel installation
+- `min_tire_width` - optional, sets the minimal tire width allowed for installation
 - `steering` - optional, if this is to be regarded a wheel for steering the vehicle
 - `required` - optional, if this wheel is required,
 - `relative` - optional, if this wheel should offset it's position along the part's    
