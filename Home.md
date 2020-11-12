@@ -38,6 +38,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 - [[Part]]
   - [[Part - Default Installation Handler]]
   - [[Part - Wheel Installation Handler]]
+  - [[Part - Tire Installation Handler]]
   - [[Part - Connector Installation Handler]]
   - <-->
   - [[Part - Seats Function]]
@@ -48,6 +49,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
   - [[Part - Container Function]]
   - [[Part - Slot Provider Function]]
   - [[Part - Color Function]]
+  - [[Part - Tire Function]]
 - [[Material]]
 - [[Consumable]] (Food, Beverages)
 - [[Block]]
