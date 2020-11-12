@@ -34,10 +34,10 @@ used for rendering a wheel correctly (left/right sided)
 see [[Part - Wheel Installation handler]] to see the relation
 - `radius` - quick way to add a radius value for this wheelslot, if you e.g. set it    
 to 8, it will internally parse it to `min tire 7`, `max 9` and `min wheel 4`, if you want exact     
-limiting values, use `min_radius` or `max_radius` settingsz
+limiting values, use `max_radius`, `min_radius` or `min_tire_width` settings
 - `width` - quick way to add a width value for this wheelslot, if you e.g. set it    
 to 3, it will internally parse it to `min tire 2`, `max 4` and `min wheel 2`, if you want exact     
-limiting values, use `min_width` or `max_width` settings
+limiting values, use `max_width`, `min_width` or `min_tire_width` settings
 - `min_radius` - optional, sets the minimal radius allowed for wheel installation
 - `max_radius` - optional, sets the maximal radius allowed for wheel installation
 - `min_tire_radius` - optional, sets the minimal tire radius allowed for installation
