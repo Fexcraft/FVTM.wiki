@@ -30,3 +30,4 @@ Here an overview of the available fields:
 - `Width` - width of the wheel
 - `Connector` - connector size, e.g. if 2, will only install on wheelslots with size 2    
 if leaving empty, defaults to `0` (zero)
+- `Tireless` - default `true`, if the wheel has a tire already included (e.g. when importing old models)
