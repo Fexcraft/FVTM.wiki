@@ -74,7 +74,7 @@ into them once the vehicle is created, example:
   circumstances (e.g. not marked as compatible with the vehicle) it will not install here either.
 - `LiftingPoints` - object, added in FVTM 3.5.45, replacement for the "constructor" attributes    
   here you define the points on which the constructor center lift will 'lift' the vehicle up ingame,    
-  (please not this is only neccessary for LAND vehicles, rail and other vehicles work otherwise),    
+  (please note this is only neccessary for LAND vehicles, rail and other vehicles work differently),    
   example contents:    
   - `"left_front": [ 32, 2.5, 24, "left_rear" ],`    
   - `"right_rear0": [ -202, -18, -24, "right_rear1", 2 ],`    
