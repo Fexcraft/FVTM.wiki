@@ -24,9 +24,9 @@ Here an overview of all fields:
 catenary vehicle or no (set to `true` if yes), use only one of them!
 - `WheelSpringStrength` - optional
 - `Bouyancy` - optional, for ships/boats (water vehicles)
-- `LookUpModifier` - optional, for air vehicles
-- `LookDownModifier` - optional, for air vehicles
-- `RollLeftModifier` - optional, for air vehicles
-- `RollRightModifier` - optional, for air vehicles
+- ~~`LookUpModifier` - optional, for air vehicles~~
+- ~~`LookDownModifier` - optional, for air vehicles~~
+- ~~`RollLeftModifier` - optional, for air vehicles~~
+- ~~`RollRightModifier` - optional, for air vehicles~~
 - `Drag` - optional, for air vehicles
 - `TrailerAdjustmentAxe` - optional, for trailers, default `1`
