@@ -97,7 +97,6 @@ Here some information for each model kind:
   # Program: chassis_primary fvtm:glow
   # Program: other_group mypack:customprogram "test" 23 false //string array
   # Program: another_group [ "mypack:anotherprogram", "test", 23, false ] //json array
-  # ProgramsEnd
 
   # Model Name
   o T3 Series
