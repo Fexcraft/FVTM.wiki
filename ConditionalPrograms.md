@@ -7,7 +7,7 @@ Note 2: as of writing this, ConditionalPrograms are not available for non-java m
 Example on how to use a Conditional Program in a Model Group:
 ```java
 somegroup.addProgram(new ConditionalPrograms.FrontLights().add(DefaultPrograms.GLOW).addElse(DefaultPrograms.RGB_PRIMARY));
-//when using imports
+//when using more fine tuned imports
 othergroup.addPrograms(new BackLights().add(GLOW).addElse(new RGBChannel("channel_id"));
 ```
 Alternatives for `addElse` are `addOpposite` or `addNegative`, if you would prefer to use them, they work the same.
