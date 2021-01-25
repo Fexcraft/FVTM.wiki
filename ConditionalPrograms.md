@@ -1,9 +1,8 @@
 ConditionalPrograms is a class containing some predefined conditional TurboList programs.    
 Please be sure to get familiar with [[DefaultPrograms]] before continuing!
 
-Note: TurboLists will be called "groups" eventually.    
-Note 2: Do not forget to "import" the class when using it to prevent compile errors.    
-Note 3: as of writing this, ConditionalPrograms are not available for non-java models yet.
+Note 1: Do not forget to "import" the class when using it to prevent compile errors.    
+Note 2: as of writing this, ConditionalPrograms are not available for non-java models yet.
 
 Example on how to use a Conditional Program in a Model Group:
 ```java
