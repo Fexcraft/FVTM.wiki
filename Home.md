@@ -61,10 +61,11 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 - [[RailGauge]]
 - [[Recipes]] (for machines/multiblocks)
 
-### Things which require code or compiling:
-- [[Model]]s
+### Things which **may** require code or compiling:
+- [[Model]]s (java, obj, jtmt, etc)
   - [[TurboList Program]]s
     - [[DefaultPrograms]].class
+    - [[ConditionalPrograms]].class
 - [[Vehicle Script]]s
 - [[Part Installation Handler]] (custom)
 - [[Part Function]] (custom)
