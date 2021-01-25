@@ -1,11 +1,11 @@
-The so called "LegacySystem" is currently the main entity system used    
-for land and water (and maybe someday air) vehicles in FVTM.
+The so called "LegacySystem" is one of the main entity systems used    
+for land and water vehicles in FVTM.
 
 It is based on an **old** (maybe pretty pretty old by now) _FlansMod_ branch.    
 It went through many edits, improvements, extensions and other.    
-~~For part when I looked recently into FM code I couldn't find similar stuff.~~    
+_By now it even is hardly recognizable as to be related to FM._
 
-While some things may have gotten upgraded and improved like:
+Among things getting pgraded and improved are:
 - more complex engines
 - more complex and advanced fuel system
 - trailers prototype
@@ -24,8 +24,9 @@ this system and upgraded, and improved it because I'm no physics
 person, as such back in the days it was very unlikely for me to do    
 something completely from scratch.
 
-_It is decided that another system will come, that's why this is    
-called **"Legacy System"**._
+_It was decided that another system would come, that's why this is    
+got called **"Legacy System"**._
+The new one is now ready and is called the **[[BasicSystem]]**.
 - - - -
 The legacy system has a separate config data compound in vehicles!    
 It's called [[LegacyData]] <- and on that page you'll find information    
