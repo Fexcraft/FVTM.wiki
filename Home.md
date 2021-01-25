@@ -63,9 +63,12 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 
 ### Models
 - [[Model]]s (java, obj, jtmt, etc)
-  - [[TurboList Program]]s
-    - [[DefaultPrograms]].class
-    - [[ConditionalPrograms]].class
+  - Java FVTM Format
+  - WaveFront [[Obj Model]]
+  - [[JTMT]]
+- [[TurboList Program]]s
+  - [[DefaultPrograms]].class
+  - [[ConditionalPrograms]].class
 
 ### Things which require code or compiling:
 - [[Vehicle Script]]s
