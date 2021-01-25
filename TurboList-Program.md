@@ -105,5 +105,3 @@ Here some information for each model kind:
   Definitions are similar as in JTMT, you can just define the program by id    
   or add a json array or json object as arguments, or in the case of OBJ models    
   a simple "string array" where each value is separated by a ` ` space.    
-  Please note the `# ProgramsEnd` line, it tells the parser to stop searching    
-  for more entries, this is useful considering OBJ files can get pretty large.    
