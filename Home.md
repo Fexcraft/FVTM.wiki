@@ -80,7 +80,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 ### Entity/Physics Systems:
 - **Common System Components**
   - [[SwivelPoint]]s - swivel/rotation/pivot points
-  - [[Seat]]s - positions at which players or entities can sit/stand in the vehicle
+  - [Seat](https://github.com/Fexcraft/FVTM/wiki/Part---Seats-Function)s - positions at which players or entities can sit/stand in the vehicle
   - [[WheelSlot]]s - positional slots for installable wheels
 - [[LegacySystem]] - old system for **LAND** and **WATER** vehicles, eventually for **AIR/PLANE** vehicles.
   - [[LegacyData]] (vehicle config)
