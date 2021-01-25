@@ -42,7 +42,7 @@ If you want the engine to be compatible with the [[BasicSystem]]:
 - `min_rpm` - optional, minimum RPM of this engine, default `1000`
 - `max_rpm` - optional, maximum RPM of this engine, default `6000`
 - `torque_chart` - required, json object, chart with various rpm/torque ratios for this engine    
-  example (taken from [FVP](https://github.com/Fexcraft/FVP/blob/master/src/main/resources/assets/fvp/config/parts/ab1/AB1Engine.part)'s AB1 Engine): 
+  example (taken from [FVP](https://github.com/Fexcraft/FVP/blob/master/src/main/resources/assets/fvp/config/parts/ab1/AB1Engine.part)'s AB1 Engine, please note this is an **autobus** engine!) : 
   ```
   "torque_chart":{
     "500": 700,
