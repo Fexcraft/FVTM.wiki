@@ -37,3 +37,20 @@ of (active) fuel consumptions based on the current fuel (secondary group)
 - `fuel_group` - the fuel type this engine will run on, can be fine tuned to    
 request a secondary besides primary type (e.g. `diesel:petrodiesel` instead of `diesel`)    
 it can be an array with strings instead of a single value (e.g. `["diesel", "petrol"]`)
+
+If you want the engine to be compatible with the [[BasicSystem]]:
+- `min_rpm` - optional, minimum RPM of this engine, default `1000`
+- `max_rpm` - optional, maximum RPM of this engine, default `6000`
+- `torque_chart` - required, json object, chart with various rpm/torque ratios for this engine    
+  example (taken from [FVP](https://github.com/Fexcraft/FVP/blob/master/src/main/resources/assets/fvp/config/parts/ab1/AB1Engine.part)'s AB1 Engine): 
+  ```
+  "torque_chart":{
+    "500": 700,
+    "1200": 950,
+    "1900": 1600,
+    "2100": 1500,
+    "2800": 1200
+  }
+  ```
+  the json `key` is the rpm, while the json `value` is the torque for this rpm,    
+  the FVTM will automatically average a "curve" from the values in this "chart",
