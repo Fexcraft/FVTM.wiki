@@ -33,7 +33,7 @@ imported into FMT and exported to JTMT format
 - `Wavefront OBJ` - supported, extended support since 3.4.42
   - can be created in various applications
   - models are in a text format, does not need compiling
-- `Vanilla MC JSONs` - support is considered, not added yet
+- `Vanilla MC JSONs` - support is considered, **not** added yet
   - can be created in applications for modelling MC models
   - needs not compiling, it's a JSON
 - - - - -
