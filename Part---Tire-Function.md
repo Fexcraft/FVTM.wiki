@@ -28,8 +28,7 @@ Here an overview of the available fields:
 - `steering_stiffness` - optional, corner stiffness if this is a steered wheel, default `5.0`*
 - `step_height` - optional, step height of this wheel, default `1.0` (one block)
 - `material_table` - optional, json object, here you can define grip, rain-grip and stiffness   
-for every minecraft material separately (note the array doesn't need to be complete)
-  example:
+for every minecraft material separately (note the array doesn't need to be complete), example:
   ```
   "material_table":{
     "rock": [ 1, 0.5, 5.5, 6 ],
