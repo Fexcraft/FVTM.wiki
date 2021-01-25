@@ -24,7 +24,7 @@ this system and upgraded, and improved it because I'm no physics
 person, as such back in the days it was very unlikely for me to do    
 something completely from scratch.
 
-_It was decided that another system would come, that's why this is    
+_It was decided that another system would come, that's why this one    
 got called **"Legacy System"**._
 The new one is now ready and is called the **[[BasicSystem]]**.
 - - - -
