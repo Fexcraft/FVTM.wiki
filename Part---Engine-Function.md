@@ -53,4 +53,4 @@ If you want the engine to be compatible with the [[BasicSystem]]:
   }
   ```
   the json `key` is the rpm, while the json `value` is the torque for this rpm,    
-  FVTM will automatically average a "curve" from the values in this "chart",
+  FVTM will automatically average a "curve" from the values in this "chart".
