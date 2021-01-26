@@ -30,13 +30,13 @@ Here an overview of the available fields:
 - `automatic` - optional, if this transmission is automatic, default `false`
 - `throttle_ratios_up` - optional, json array with 3 values    
   throttle-to-rpm ratio based on which auto-gear-shifting is shifting **UP**,    
-  first value is for throttle bellow 30%
-  second value is for throttle bellow 70%
-  third value is for throttle above 70%
+  - first value is for throttle bellow 30%
+  - second value is for throttle bellow 70%
+  - third value is for throttle above 70%
 - `throttle_ratios_down` - optional, json array with 3 values    
   throttle-to-rpm ratio based on which auto-gear-shifting is shifting **DOWN**,    
-  first value is for throttle bellow 30%
-  second value is for throttle bellow 70%
-  third value is for throttle above 70%
+  - first value is for throttle bellow 30%
+  - second value is for throttle bellow 70%
+  - third value is for throttle above 70%
 - `efficiency` - optional, transmission efficiency, default `0.7`
 - `shift_speed` - optional, interval between auto-gear-shift attempts, default `40`
