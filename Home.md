@@ -44,6 +44,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
   - [[Part - Seats Function]]
   - [[Part - Wheel Function]]
   - [[Part - Engine Function]]
+  - [[Part - Transmission Function]]
   - [[Part - Inventory Function]]
   - [[Part - Wheel Positions Function]]
   - [[Part - Container Function]]
