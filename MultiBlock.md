@@ -55,7 +55,7 @@ Json Object entry of the Block config:
     if it's expected to have a TileEntity though!
   - on that note, yes, sub blocks do not need to have tile entities at all,    
     and unless specified as such they will not have them
-  - if you want a sub-block to have an accesible inventory by pipes,    
+  - if you want a sub-block to have an accessible inventory by pipes,    
     it does need a TileEntity
   - the core block always has a TileEntity, this cannot be changed
 - `Triggers` - optional, json array, a list of "triggers" to tell the block    
