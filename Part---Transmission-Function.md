@@ -29,6 +29,7 @@ Here an overview of the available fields:
  from highest (reverse) gear to highest (forward) gear, including "0" (neutral)
 - `efficiency` - optional, transmission efficiency, default `0.7`
 - `automatic` - optional, if this transmission is automatic, default `false`
+
 All bellow are for when the transmission is `automatic`:
 - `throttle_ratios_up` - optional, json array with 3 values    
   throttle-to-rpm ratio based on which auto-gear-shifting is shifting **UP**,    
