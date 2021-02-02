@@ -32,4 +32,6 @@ entry should be an array as well. Here each's meaning:
 - `type` - forth is the type, any part that is installable on a slot    
   and their category equals this type, can be installed on this slot
 - `category` - fifth, optional value, if missing it will be generated,    
-  this is the category a part which is installed into this slot will be identified as.
+  this is the category a part which is installed into this slot will be identified as,
+- `radius` - sixth, optional value, if missing default will be `0.25`,    
+  set's the default slot preview/hitbox for hotinstall/hotswap.
