@@ -27,7 +27,9 @@ Here an overview of the available fields:
 - `fluid` - optional, the default fluid if FLUID type (*may be defunct*)
 - `seats` - optional, either a single string or string array    
 sets from which seats the inventory can be accessed    
-(note: driver can access any inventory in the vehicle)
+(note: driver can access any inventory in the vehicle)    
+_"external"_ is a special value to make it accessible from outside    
+_"external-locked"_ is also from outside, but even when the vehicle is locked
 - `whitelist` - optional _whitelist_ to allow only specific items, pattern as follows:
   - `{ "id": "minecraft:stone", "meta": 2 }`, the meta value is _optional_
 - `blacklist` - optional _blacklist_ to disallow specific items, pattern as follows:
