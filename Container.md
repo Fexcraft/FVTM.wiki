@@ -30,6 +30,7 @@ Here the overview of the Fields in a container json config file:
 - `Textures` - optional array of [[NamedResourceLocation]]s - the container's textures
 - `Primary` - optional, default primary [[RGB]] color
 - `Secondary` - optional, default secondary [[RGB]] color
+- `KeyType` - optional, specific Key ([[Material]]) registry name to be spawned, default `gep:key`
 - `InventoryType` - currently available are `FLUID` and `ITEM`
 - `InventorySize` - inventory stacks or fluid(mB) capacity
 - `FluidType` - optional, default fluid in the Container _may be defunct_
