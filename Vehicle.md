@@ -45,6 +45,8 @@ Here the overview of the Fields in a vehicle json config file:
   color channels in a vehicle as wanted, primary and secondary will exists regardless (hardcoded)    
   example: `"Colors":{ "trimary": "#cdcdcd", "interior_tint": "#efcdab" }`
 - `RequiredParts` - optional, (category) list of required parts for the vehicle to spawn
+- `MaxKeys` - optional, max amount of key items that can be spawned for this vehicle, default `5`
+- `KeyType` - optional, specific Key ([[Material]]) registry name to be spawned, default `gep:key`
 - `Attributes` - the vehicle's default [[Attribute]]s
 - `WheelPositions` - the vehicle's default wheel positions ([[WheelSlot]]),    
 unless you **are for sure** using parts for this vehicle specifying the default positions    
