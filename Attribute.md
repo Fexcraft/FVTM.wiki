@@ -51,7 +51,6 @@ Here an overview of the fields:
     - `boolean_array`
     - `integer_array`
     - `float_array`
-    - `object`
   - since 3.6.52 you can register new Attribute classes into FVTM
 - `target` - optional, the target of your attribute, in a vehicle config you can    
 skip this, in a part config you can fine tune the desired target(s) as listed bellow    
