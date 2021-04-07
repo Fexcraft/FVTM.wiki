@@ -66,6 +66,11 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 - [[RailGauge]]
 - [[Recipes]] (for machines/multiblocks)
 
+### Attributes / Customization
+- [[Attribute]]
+  - [Default Attributes](https://github.com/Fexcraft/FVTM/blob/833785ddae2bd12759db8e4940ea5c9cdcb8968c/src/main/java/net/fexcraft/mod/fvtm/data/vehicle/VehicleType.java#L57)
+- (Attribute) [[Modifier]]
+
 ### Models & Visuals
 - [[Model]]s (java, obj, jtmt, etc)
   - Java FVTM Format
@@ -74,6 +79,8 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 - [[TurboList Program]]s
   - [[DefaultPrograms]].class
   - [[ConditionalPrograms]].class
+  - [[FunctionalPrograms]].class
+    - [[ProgramConditions]].class
 
 ### Things which require code or compiling:
 - [[Vehicle Script]]s
@@ -102,11 +109,13 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
   - [[TiM Data]] (vehicle config data)
 - More added upon request, if reasonable.
 
+### Compat Mods
+- [FVTM-PotR](https://www.curseforge.com/minecraft/mc-mods/fvtm-pollution-of-the-realms-compat) (Pollution of the Realms)
+  - [[FVTM-PotR]] (setup info)
+- [FVTM-MTS](https://www.curseforge.com/minecraft/mc-mods/fvtm-immersive-vehicles-compat) (Immersive Vehicles)
+
 ### Other things:
 - [[RGB]]
-- [[Attribute]]
-  - [[Default Attributes]]
-  - [[Modifier]]
 - [[ContentFilter]]
 - [[NamedResourceLocation]]
 
