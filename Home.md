@@ -40,7 +40,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
   - [[Part - Wheel Installation Handler]]
   - [[Part - Tire Installation Handler]]
   - [[Part - Connector Installation Handler]]
-  - <-->
+  - <- Integrated Functions ->
   - [[Part - Seats Function]]
   - [[Part - Wheel Function]]
   - [[Part - Engine Function]]
@@ -51,6 +51,9 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
   - [[Part - Slot Provider Function]]
   - [[Part - Color Function]]
   - [[Part - Tire Function]]
+  - <- COMPAT Functions ->
+  - [[Part - Emitter Function]] (PotR Compat)
+  - [[Part - Filter Function]] (PotR Compat)
 - [[Material]]
 - [[Consumable]] (Food, Beverages)
 - [[Block]]
@@ -73,6 +76,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 
 ### Things which require code or compiling:
 - [[Vehicle Script]]s
+  - [[ContainerScript]] (for creating custom cranes or other machines carrying containers)
 - [[Part Installation Handler]] (custom)
 - [[Part Function]] (custom)
 - [[BlockScript]]s
