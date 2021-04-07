@@ -55,7 +55,7 @@ of the attribute's value as the attribute's value
 - `update` - the update pass this modifier will be applied on, available are:    
 `INITIAL` - on install/reset, `ENTITY` - on entity update (tick), `MANUAL` - manual
 - `target` - the target attribute of your modifier
-- `impl` - (code) modifier implementation, when missing `float` is applied valid are:    
+- `impl` - (code) modifier implementation (when missing `float` is default), valid are:    
   - `float` - processes float or integer type values
   - `integer` - processes integer or float type values (note it returns as `int`, no decimals!)
   - `string` - processes string type values
