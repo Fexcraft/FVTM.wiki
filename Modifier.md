@@ -59,4 +59,4 @@ of the attribute's value as the attribute's value
   - `float` - processes float or integer type values
   - `integer` - processes integer or float type values (note it returns as `int`, no decimals!)
   - `string` - processes string type values
-  - since 3.6.52 new modifier impls can be registered to FVTM
+  - since 3.6.52 you can register new Modifier classes (implementations) into FVTM
