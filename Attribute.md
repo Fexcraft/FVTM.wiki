@@ -7,7 +7,7 @@ JSON config: yes
 ```
 
 Attributes are a new feature added in FVTM `3`!    
-_Currently FVTM uses the 4th prototype of the Attribute System._
+_Currently FVTM uses the 5th prototype of the Attribute System._
 
 A Vehicle can store as many attributes as you give it.    
 Some attributes can change the vehicle's behaviour,     
@@ -45,12 +45,14 @@ Here an overview of the fields:
   - `boolean`, `bool` - the value of your attribute will be a java Boolean
   - `tristate`, `ternary` - the value of your attribute will be a java Boolean    
   with optional `null` value as third state, an example usage of this is the default `turn_lights` attribute of cars
+  - `vector3`, `vec3` - the value of your attribute will be a 3 axe (x/y/z) Vec3f class 
   - there are unimplemented but planned types also
     - `string_array`
     - `boolean_array`
     - `integer_array`
     - `float_array`
     - `object`
+  - since 3.6.52 you can register new Attribute classes into FVTM
 - `target` - optional, the target of your attribute, in a vehicle config you can    
 skip this, in a part config you can fine tune the desired target(s) as listed bellow    
 note: you can define multiple targets by using commas, use an `!` before the target    
@@ -65,6 +67,7 @@ to prevent addition into a specific target instead
 - `max` - the maximal value of the attribute (ignored for strings/booleans)
 - `editable` - if the attribute is editable (ingame)
 - `seat` - optional, the seat the attribute is assigned to (ingame)
+  since 3.6.52 can be also in form of a json array to specify multiple seats
 - `hitbox` - optional, makes the attribute toggable "physically" by the driver/passenger
   - can either have a single defined position, for any value, e.g.:
     `"hitbox": [ x, y, z, size ]`
@@ -88,6 +91,7 @@ to prevent addition into a specific target instead
   - if you want a hitbox to follow a specific [[SwivelPoint]] add it's id as last value of the array    
   e.g. `"hitbox": [ x, y, z, size, point_id ]`
 - `external` - if the attribute is to be accessed from outside (not passender/driver), default `false`
+- `group` - group of the attribute, to group multiple attributes together
 
 ### _Modifiers_
 Attributes can have [[Modifier]]s, those are added into the vehicle via [[Part]]s.    
@@ -95,5 +99,5 @@ It happens in a similar manner as adding Attributes.
 
 Modifiers allow for example to rise a specific value when a part is installed.    
 One example is the weight modifier found in some parts of FVP (addonpack).    
-Once there is a new EntitySystem, weight of vehicles might/will matter more.    
+For example vehicle weight matters in [[BasicSystem]]    
 For more info on Modifiers check the [[Modifier]]s page!
