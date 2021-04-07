@@ -36,6 +36,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 ### Afterwards:
 - [[Vehicle]]
 - [[Part]]
+  - <- Integrated Installation Handlers ->
   - [[Part - Default Installation Handler]]
   - [[Part - Wheel Installation Handler]]
   - [[Part - Tire Installation Handler]]
