@@ -98,5 +98,5 @@ It happens in a similar manner as adding Attributes.
 
 Modifiers allow for example to rise a specific value when a part is installed.    
 One example is the weight modifier found in some parts of FVP (addonpack).    
-For example vehicle weight matters in [[BasicSystem]]    
+For example vehicle weight matters in [[BasicSystem]].    
 For more info on Modifiers check the [[Modifier]]s page!
