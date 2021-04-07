@@ -7,13 +7,12 @@ JSON config: yes
 ```
 
 Modifiers are a new feature added in FVTM `3`!    
-_Currently FVTM uses the 4th prototype of the Attribute System._
+_Currently FVTM uses the 5th prototype of the Attribute System._
 
 Modifiers can be appended to [[Attribute]]s to change their value    
 and in effect change the vehicle's behaviour or appearance.
 
 Modifiers are created in a similar way as Attributes.    
-_Currently there are only 2 Modifier types, string and float._
 
 Example config (taken from FVP / C10):
 ```json
@@ -27,19 +26,19 @@ Example config (taken from FVP / C10):
     ],
     "Modifiers":[
     	{
-    		"id": "weight", "type": "additive",
+    		"id": "weight",
+                "type": "additive",
     		"target": "vehicle:weight",
-    		"value": "125.445", "priority": "veryhigh"
+    		"value": "125.445",
+                "priority": "veryhigh",
+                "impl": "float"
     	}
     ]
 }
 ```
 Here an overview of the fields:
 - `id` - the ID of the modifier
-- `val` - the string value of this modifier if this is a string modifier,    
-else do not create this field
-- `value` - the float value of this modifier if this is a float modifier,    
-else do not create this field
+- `value` - the value of this modifier
 - `priority` - the priority of application of this modifier, the higher    
 the sooner it will get processed, valid are: `VERYHIGH`, `HIGH`, `NORMAL`, `LOW`, `VERYLOW`
 - `type` - the _modifier type_ of this modifier, available are:
@@ -56,3 +55,8 @@ of the attribute's value as the attribute's value
 - `update` - the update pass this modifier will be applied on, available are:    
 `INITIAL` - on install/reset, `ENTITY` - on entity update (tick), `MANUAL` - manual
 - `target` - the target attribute of your modifier
+- `impl` - (code) modifier implementation, when missing `float` is applied valid are:    
+  - `float` - processes float or integer type values
+  - `integer` - processes integer or float type values (note it returns as `int`, no decimals!)
+  - `string` - processes string type values
+  - since 3.6.52 new modifier impls can be registered to FVTM
