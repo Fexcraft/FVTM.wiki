@@ -19,14 +19,14 @@ All of them base on the same super class, so they share a lot in common.
 FVTM Currently supports a few models formats, although only the main one is    
 confirmed to be fully working and tested. Here a list of all though:
 - `FVTM v.3 Scheme` - a TurboList and latest FCL-TMT based up-to-date format.
-  - can be modelled and exported from [FMT-Standalone](https://github.com/Fexcraft/FMT-Standalone)
+  - can be modelled and exported from [FMT](https://github.com/Fexcraft/FMT)
   - models can be made in **SMP Modelling Toolbox 2** too, afterwards quickly    
 imported into FMT and exported to FVTM format
     - models can be also manually converted from flans/smp format into fvtm if    
 desired so, details on how to - on request (e.g. discord)
   - ***this format requires a model to be compiled***, since it's java
 - `JTMT v.2` - a custom json format that can be parsed into the FVTM one
-  - can be modelled and exported from  [FMT-Standalone](https://github.com/Fexcraft/FMT-Standalone)
+  - can be modelled and exported from  [FMT](https://github.com/Fexcraft/FMT)
   - models can be made in **SMP Modelling Toolbox 2** too, afterwards quickly    
 imported into FMT and exported to JTMT format
   - ***this format does NOT require a model to be compiled***, it is a JSON
