@@ -53,8 +53,8 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
   - [[Part - Color Function]]
   - [[Part - Tire Function]]
   - <- COMPAT Functions ->
-  - [[Part - Emitter Function]] (PotR Compat)
-  - [[Part - Filter Function]] (PotR Compat)
+  - [[Part - Emitter Function]] ([PotR Compat](https://github.com/Fexcraft/FVTM/wiki#compat-mods))
+  - [[Part - Filter Function]] ([PotR Compat](https://github.com/Fexcraft/FVTM/wiki#compat-mods))
 - [[Material]]
 - [[Consumable]] (Food, Beverages)
 - [[Block]]
