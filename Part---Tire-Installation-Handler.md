@@ -7,7 +7,7 @@ From FVTM: yes
 
 This Installation handler allows you to install a part as tire "into"    
 another part that is already installed as wheel on a [[WheelSlot]]s.    
-You can enter here various settings of the wheel for it to get only    
+You can enter here various settings of the tire for it to get only    
 installed into matching [[WheelSlot]]s and Wheel parts.
 
 Offset and other calculations are automatical from the values you specify    
