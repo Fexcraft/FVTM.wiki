@@ -103,7 +103,7 @@ can be defined in the 3 following ways:
   - e.g.
     ```
       "Required":{
-        "<packid>:<vehicleid>": "incompatible_category_here"
+        "<packid>:<vehicleid>": "required_category_here"
       }
     ```
     - new shorter way to define a single required part
