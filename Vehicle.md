@@ -86,6 +86,7 @@ into them once the vehicle is created, example:
   - 4th value is the counter piece id, optional    
   - 5th value is the offset, useful when using multiple lifting points on the same side    
     and a lifinting point is "deeper" into the vehicle than the outmost one, optional    
+- `Overlay` - string (id of the [[Steering Overlay]]) or object (data) to create a custom Overlay (WIP)    
 - - -
 This datatype creates _`an own`_ Item, as such you will need to create a ItemModel JSON and supply a texture,    
 this is a vanilla/forge process, as such customisation and other is not matter of FVTM.    
