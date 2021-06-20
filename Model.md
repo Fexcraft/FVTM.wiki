@@ -82,7 +82,7 @@ note: make sure to append `.class`, else the parser will think it's something el
 - `FCL Model Registry` - once you export a Model via FMT and the FVTM exporter    
 you may notice the `@fModel()` annotation before the class declaration,    
 thanks to this field, once FCL starts and finds this model it will cache it,    
-and FVTM can grab the model out of FCL registry by the dress you specify in    
+and FVTM can grab the model out of FCL registry by the adress you specify in    
 the `@fModel` field, example: `fvp:models/vehicle/c9` (put the same to config!);    
 _note: you can name the adress however you want,    
 but please follow the pattern `<packid>:models/<custom>`!_
