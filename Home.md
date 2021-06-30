@@ -18,7 +18,7 @@ Help is appreciated!
 
 # General Usage Guides
 ### Video Guides
-- [[Setting up a Constructor]]
+- [Setting Up a Constructor and Basic Usage](https://youtu.be/oUiID2tKFUc)
 - (Rail) [Junction & Track Placing](https://youtu.be/YhWpdJINuB0)
 - (Rail) [Rail Placing GUI](https://youtu.be/b7-JKpDAdVE)
 - (Road) [Road Placing GUI](https://youtu.be/MyPey50FgDY)
