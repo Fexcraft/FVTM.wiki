@@ -16,7 +16,13 @@ Among other you can create with FVTM packs:
 The wiki is still work in progress!
 Help is appreciated!
 
-# Do I need to know java?
+# General Usage Guides
+### Video Guides
+- [[Setting up a Constructor]]
+### More?
+- if you made or know of a video or text guide please notify me and I'll add it here!
+
+# Do I need to know java to make content?
 ### Depending on what you want to do - ``no``.    
 A lot is pre-configured, a lot you can do via the config files.    
 GUIs, Inventories, Fluids, Capabilities, all is there, you just give the mod your assets (textures/models)    
@@ -118,8 +124,3 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 - [[RGB]]
 - [[ContentFilter]]
 - [[NamedResourceLocation]]
-
-# General Usage Guides?
-Well, not written yet, you can always join our discord for general help    
-or if you want to write a guide, ***or if you made a video or something    
-and want it linked here.***
