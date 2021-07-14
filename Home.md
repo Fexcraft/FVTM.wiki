@@ -73,6 +73,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 - [[RoadSign]]
 - [[Container]] (shipping)
 - [[RailGauge]]
+- [[Cloth]]
 - [[Recipes]] (for machines/multiblocks)
 
 ### Attributes / Customization
