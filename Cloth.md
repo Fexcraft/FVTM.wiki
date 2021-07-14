@@ -8,7 +8,7 @@ Has TMT Model: yes/optional
 Config location: ./assets/<packid>/config/clothes/<here>.cloth
 Model location: net.fexcraft.mod.addon.<packid>.models.cloth.<here> OR CUSTOM
 ```
-A recent addition to FVTM.
+A recent addition to FVTM.    
 --  W.I.P.
 - - -
 --  W.I.P.
