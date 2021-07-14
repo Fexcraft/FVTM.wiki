@@ -52,11 +52,17 @@ Here an overview of the available fields:
     - `x` - x coordinate of the part, may/can be `0`
     - `y` - y coordinate of the part, may/can be `0`
     - `z` - z coordinate of the part, may/can be `0`
-  - e.g. `[ x, y, z, "<packid>:<vehicleid>"]`
+    - `rx`- optional (visual-only) x part rotation
+    - `ry`- optional (visual-only) y part rotation
+    - `rz`- optional (visual-only) z part rotation
+  - e.g. `[ x, y, z, "<packid>:<vehicleid>"]` or `[ x, y, z, "<packid>:<vehicleid>", rx, ry, rz ]`
     - `x` - x coordinate of the part, may/can be `0`
     - `y` - y coordinate of the part, may/can be `0`
     - `z` - z coordinate of the part, may/can be `0`
-    - as last the unique id of the vehicle
+    - the unique id of the vehicle
+    - `rx`- optional (visual-only) x part rotation
+    - `ry`- optional (visual-only) y part rotation
+    - `rz`- optional (visual-only) z part rotation
   - e.g. `"<packid>:<vehicleid>"`
     - just the unique vehicle id as string, with default coordinate of 0, 0, 0
 - `Incompatible` - **optional**, this is an list with the incompable parts per vehicle listed    
