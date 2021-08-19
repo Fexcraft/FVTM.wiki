@@ -43,6 +43,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 2. [Converting SMP Models to FMT & regrouping+markers](https://youtu.be/dHksChaRSyo)
 - - - - 
 ### Afterwards:
+- [[Addon]]
 - [[Vehicle]]
 - [[Part]]
   - <- Integrated Installation Handlers ->
