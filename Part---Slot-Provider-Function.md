@@ -35,3 +35,5 @@ entry should be an array as well. Here each's meaning:
   this is the category a part which is installed into this slot will be identified as,
 - `radius` - sixth, optional value, if missing default will be `0.25`,    
   set's the default slot preview/hitbox for hotinstall/hotswap.
+- `rotation` - seventh, optional value, json array, if missing default is `[ 0, 0, 0 ]`    
+  wrapped x/y/z rotation for the part which will be installed on this part slot
