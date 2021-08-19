@@ -11,7 +11,7 @@ For an addon to work, especially if you are not hardcoding one via code,
 you need to create an `addonpack.fvtm` file in the `/assets/<packid>` directory.
 
 - - -
-Here the overview of the Fields in a vehicle json config file:
+Here the overview of the Fields in a addon json config file:
 - `RegistryName` - the registryname, usually `fvtm:packid`
 - `Name` - this Addon's name
 - `Authors` - json array, list of Authors of this Addon
