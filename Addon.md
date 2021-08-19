@@ -16,8 +16,8 @@ Here the overview of the Fields in a addon json config file:
 - `Name` - this Addon's name
 - `Authors` - json array, list of Authors of this Addon
 - `Author` - string, name of this Addon's Author
-- `URL` - url of this addon (official post, website, etc)
-- `License` - link to this addon's license
+- `URL` - url of this Addon (official post, website, etc)
+- `License` - link to this Addon's license
 - `UpdateID` - Fexcraft [FCL API Update ID](https://fexcraft.net/servioices/fcl) (public use not available yet)
 - `GenerateLang` - DEV boolean value, if on boot FVTM should check for missing lang file entries and fill them out    
   (please remember to turn this back off, else every time you launch a (dev) instance this will run)
