@@ -6,7 +6,7 @@ File Ending: .fvtm
 Config location: ./assets/<packid>/addonpack.fvtm
 ```
 
-Addon packs are the very beginning for addinf content via FVTM.    
+Addon packs are the very beginning for adding content via FVTM.    
 For an addon to work, especially if you are not hardcoding one via code,    
 you need to create an `addonpack.fvtm` file in the `/assets/<packid>` directory.
 
