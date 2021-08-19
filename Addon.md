@@ -75,5 +75,5 @@ Rough Pack type overview:
 
 Please note that both types of "Lite" addons are pretty much the same,    
 it depends on you if you provide a `pack.mcmeta` file so that minecraft    
-recognises it as a _ResourcePack_ and accepts in /resourcepacks/ folder.
+recognises it as a _ResourcePack_ and accepts in /resourcepacks/ folder.    
 Otherwise it can be only loaded via /config/fvtm/packs.
