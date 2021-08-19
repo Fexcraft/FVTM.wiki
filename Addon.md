@@ -66,7 +66,7 @@ Rough Pack type overview:
   - has to be selected as **active** resourcepack for textures to load
   - **installation**: goes to `/resourcepacks/` folder on client side, `/config/fvtm/packs/` on server side
 - `Lite Addon` (Config-Only Type)
-  - not registered as anything
+  - **not** registered as Mod or ResourcePack
   - almost same as resourcepack type addon
   - can not use Java Models
   - can not implement anything new via code
