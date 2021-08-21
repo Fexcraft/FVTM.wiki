@@ -42,6 +42,8 @@ example :
     }
 }
 ```
+- `JavaModels` - optional, if this pack uses Java Models, to be used with packs    
+that can be loaded as resourcepacks but use compiled java (class) models
 - - -
 # "Lite" Packs
 Starting with FVTM 3.6.56 you can create "lite" addon packs.    
@@ -61,14 +63,14 @@ Rough Pack type overview:
   - **installation**: goes to `/mods/` folder
 - `Lite Addon` (ResourcePack type)
   - registered as ResourcePack
-  - can not use Java Models
+  - can not use Java Models (unless configured to & compiled)
   - can not implement anything new via code
   - has to be selected as **active** resourcepack for textures to load
   - **installation**: goes to `/resourcepacks/` folder on client side, `/config/fvtm/packs/` on server side
 - `Lite Addon` (Config-Only Type)
   - **not** registered as Mod or ResourcePack
   - almost same as resourcepack type addon
-  - can not use Java Models
+  - can not use Java Models (unless configured to & compiled)
   - can not implement anything new via code
   - can not provide textures
   - **installation**: goes intto `/config/fvtm/packs/` folder
