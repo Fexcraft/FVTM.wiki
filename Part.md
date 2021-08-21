@@ -44,8 +44,19 @@ Here the overview of the Fields in a part json config file:
 - `Function` - optional, defines one function
 - `Functions` - optional, array of functions (see [[Part Function]])
 - `Installtion` - optional, see [[Part Installation Handler]]
-- `Script` - optional, class adress of a [[Vehicle Script]]
-- `Scripts` - optional, array of [[Vehicle Script]] classes
+- `Script` - optional, class adress of a [[Vehicle Script]]    
+or when the script you want to use requires init/data:
+```js
+"Script":{
+    "clazz": "my.pack.scripts.MyScript.class",
+    "data": {
+        "info": "content of this may vary based on script",
+        "width": 5,
+        "default": false
+    }
+}
+```
+- `Scripts` - optional, array of [[Vehicle Script]] classes (optionally with data, see above)
 - `Model` - the [[Model]], check the wiki page for more info,    
 set as `"null"` if the part is expected to have no model
 - - -
