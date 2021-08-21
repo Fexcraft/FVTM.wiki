@@ -50,7 +50,7 @@ Starting with FVTM 3.6.56 you can create "lite" addon packs.
 Their main advantage is they do not need to be registered as mod    
 nor need the relevant files, being optimal for very small packs    
 or server side tweak packs (e.g. adding just recipes).    
-On the other side, you can not use any kind of Java Models    
+On the other side, you can not use some kinds of Java Models    
 or custom code inside of such a pack (but you can use anything    
 FVTM or packs loaded as mods provide still!).
 
