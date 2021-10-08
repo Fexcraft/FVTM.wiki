@@ -1,4 +1,3 @@
-~~## Note: the wiki will be only updated with info for FVTM 3 and up.~~
 # Note: This wiki will not be updated anymore.
 # As soon the new dedicated wiki is done this will will be deleted.
 # Until then, this wiki is still moderately actual/valid.
