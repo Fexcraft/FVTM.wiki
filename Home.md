@@ -1,5 +1,10 @@
-## Note: the wiki will be only updated with info for FVTM 3 and up.
+~~## Note: the wiki will be only updated with info for FVTM 3 and up.~~
+# Note: This wiki will not be updated anymore.
+# As soon the new dedicated wiki is done this will will be deleted.
+# Until then, this wiki is still moderately actual/valid.
+New wiki: https://fexcraft.net/wiki/mod/fvtm
 
+- - - 
 # Welcome to the FVTM Wiki!
 
 FVTM is a mod featuring and allowing you to create many things - relatively simple up to advanced.    
