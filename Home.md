@@ -1,5 +1,5 @@
 # Note: This wiki will not be updated anymore.
-# As soon the new dedicated wiki is done this will will be deleted.
+# As soon the new dedicated wiki is done this one will be deleted.
 # Until then, this wiki is still moderately actual/valid.
 New wiki: https://fexcraft.net/wiki/mod/fvtm
 
