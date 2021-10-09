@@ -1,4 +1,4 @@
-New [https://fexcraft.net/wiki/mod/fvtm](WIKI here).
+New [WIKI here](https://fexcraft.net/wiki/mod/fvtm).
 
 _Creatables_
 - [[Vehicle]]
