@@ -13,6 +13,5 @@ _Creatables_
 - [[Attribute]]s
   - [[Modifier]]s
 - [[Model]]s
-- [[Recipes]]
 
 [[Home]]
