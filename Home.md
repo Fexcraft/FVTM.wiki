@@ -39,12 +39,7 @@ You need to know java if you want to do more advanced things - like Vehicle Scri
 You have to know what you're doing then, but if you do, it's not all too hard either.
 
 # Want to create Content?
-#### Text Guides    
-1. [[Setting Up]] (Standard Addon)    
-2. [[Setting Up - Step 2]] (Standard Addon)
-#### Video Guides:    
-1. [FVTM PDK Setup](https://youtu.be/VFuscY-sU6Q) (covers text guide 1 and 2, standard addon)
-2. [Converting SMP Models to FMT & regrouping+markers](https://youtu.be/dHksChaRSyo)
+Visit [https://fexcraft.net/wiki/mod/fvtm#contentcreation](https://fexcraft.net/wiki/mod/fvtm#contentcreation)
 - - - - 
 ### Afterwards:
 - [[Addon]]
