@@ -42,7 +42,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 Visit [https://fexcraft.net/wiki/mod/fvtm#contentcreation](https://fexcraft.net/wiki/mod/fvtm#contentcreation)
 - - - - 
 ### Afterwards:
-- [[Addon]]
+- [Addon](https://fexcraft.net/wiki/mod/fvtm/addon)
 - [[Vehicle]]
 - [[Part]]
   - <- Integrated Installation Handlers ->
