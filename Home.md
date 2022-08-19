@@ -79,7 +79,7 @@ You have to know what you're doing then, but if you do, it's not all too hard ei
 - [[Container]] (shipping)
 - [[RailGauge]]
 - [[Cloth]]
-- [[Recipes]] (for machines/multiblocks)
+- [Recipes](https://fexcraft.net/wiki/mod/fvtm/recipes) (for machines/multiblocks)
 
 ### Attributes / Customization
 - [[Attribute]]
