@@ -15,7 +15,7 @@ Among other you can create with FVTM packs:
   - fuel containers
 - food & beverages
 - fully functional (shipping) containers
-- roadsigns
+- traffic signs
 
 The wiki is still work in progress!
 Help is appreciated!
