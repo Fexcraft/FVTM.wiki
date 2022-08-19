@@ -64,7 +64,6 @@ Visit [https://fexcraft.net/wiki/mod/fvtm#contentcreation](https://fexcraft.net/
   - [[MultiBlock]]
     - [[CraftBlockScript]] (default impl)
 - [[Fuel]]
-- [[RoadSign]]
 - [[Container]] (shipping)
 - [[RailGauge]]
 - [[Cloth]]
