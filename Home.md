@@ -21,13 +21,7 @@ The wiki is still work in progress!
 Help is appreciated!
 
 # General Usage Guides
-### Video Guides
-- [Setting Up a Constructor and Basic Usage](https://youtu.be/oUiID2tKFUc)
-- (Rail) [Junction & Track Placing](https://youtu.be/YhWpdJINuB0)
-- (Rail) [Rail Placing GUI](https://youtu.be/b7-JKpDAdVE)
-- (Road) [Road Placing GUI](https://youtu.be/MyPey50FgDY)
-### More?
-- if you made or know of a video or text guide please notify me and I'll add it here!
+Visit [https://fexcraft.net/wiki/mod/fvtm#guides](https://fexcraft.net/wiki/mod/fvtm#guides)
 
 # Do I need to know java to make content?
 ### Depending on what you want to do - ``no``.    
